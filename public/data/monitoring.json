@@ -2,7 +2,7 @@
   "version": 1,
   "geographicScope": "US",
   "internationalPaused": true,
-  "lastAttemptAt": "2026-12-01T01:14:09.971Z",
+  "lastAttemptAt": "2026-12-02T17:59:55.781Z",
   "jurisdictions": [
     {
       "code": "AL",
@@ -18,15 +18,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "PDF 문서 해시 · 본문 의미/수치 추출 미연결",
       "contentHash": "33c3a3bb6f1b0f737e9cad4f0100335f5c30c70d5b5fa90ea529473aa77e08f9",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 593
+      "durationMs": 657
     },
     {
       "code": "AK",
@@ -42,7 +42,7 @@
       "automatic": true,
       "referenceDate": null,
       "changed": null,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "c4fd83400d8e21116e4c58221df0aff090812e72a311edf0e3d2b60afa1fa135",
@@ -50,7 +50,7 @@
       "status": "access_failed",
       "message": "HTTP 404 · 마지막 정상 문서 해시·원본 기준일 유지.",
       "quantityStatus": "not_extracted",
-      "durationMs": 507
+      "durationMs": 773
     },
     {
       "code": "AZ",
@@ -66,11 +66,11 @@
       "automatic": true,
       "referenceDate": null,
       "changed": null,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "status": "access_failed",
       "message": "HTTP 403 · 마지막 정상 문서 해시·원본 기준일 유지.",
-      "durationMs": 100
+      "durationMs": 184
     },
     {
       "code": "AR",
@@ -89,14 +89,14 @@
       "automatic": true,
       "referenceDate": null,
       "changed": true,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "status": "success_changed",
       "message": "등록한 문서 내용 변경 감지. Tesla 관련 의미는 원문 재검토 필요.",
-      "durationMs": 908,
+      "durationMs": 1063,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
-      "contentHash": "9918c528601799a9f8eae14632c9580d5af2b9cbafe47221b9ec6728ecfdf16e",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "contentHash": "b0cc786221a769eae372a4518d0ecb9b2d89cdfad36aa1d06dcb9d2849c14a87",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "quantityStatus": "not_extracted"
     },
     {
@@ -116,15 +116,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "fe3f5d851bd8c0cedf76e2f82d6c6e5f0978f463b78733f720d15ad611193b33",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 61
+      "durationMs": 111
     },
     {
       "code": "CO",
@@ -140,15 +140,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "31d0dc9b15642513b463331f8f5e39d66fda420095043de848594b3063f4f813",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 131
+      "durationMs": 185
     },
     {
       "code": "CT",
@@ -164,15 +164,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "faeeaebadbbd0c3f5defd66341518ac9e32fc7a39942a545189d8d550d4887bf",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 784
+      "durationMs": 1425
     },
     {
       "code": "DE",
@@ -188,15 +188,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "2f169eab3ba0d0c4031e6cb5a4aa63bb524c3a95bb9d2964fa0406a8f289a05b",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 536
+      "durationMs": 409
     },
     {
       "code": "DC",
@@ -211,16 +211,16 @@
       "checkedOn": "2026-10-23",
       "automatic": true,
       "referenceDate": null,
-      "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "changed": true,
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
-      "contentHash": "2a87ef9b1300e8ceb10277cad49a37adc84d385ebaf6b11b5d3823b8bcee9db7",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
-      "status": "success_unchanged",
-      "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
+      "contentHash": "b435730e1e1814a643b64b0c815473b39926e986f84a1d268a24d0e76cfff9b4",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
+      "status": "success_changed",
+      "message": "등록한 문서 내용 변경 감지. Tesla 관련 의미는 원문 재검토 필요.",
       "quantityStatus": "not_extracted",
-      "durationMs": 1139
+      "durationMs": 1840
     },
     {
       "code": "FL",
@@ -239,15 +239,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "3b22911461a9fe5b53ba3a70104d93af47ebd3867502ea942ad4716d9f50f499",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 1307
+      "durationMs": 1265
     },
     {
       "code": "GA",
@@ -266,15 +266,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "PDF 문서 해시 · 본문 의미/수치 추출 미연결",
       "contentHash": "2e148fa3a3b5bd3f995c74e1c6b15e3e6afa28b5fd48865a9b58eb95a637ed47",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 383
+      "durationMs": 663
     },
     {
       "code": "HI",
@@ -293,15 +293,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "PDF 문서 해시 · 본문 의미/수치 추출 미연결",
       "contentHash": "09bb091ec9caf8f9d88a1d4da7ed9ccd0a41df2168ab33c57f6c6a5f26689c92",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 204
+      "durationMs": 254
     },
     {
       "code": "ID",
@@ -317,11 +317,11 @@
       "automatic": true,
       "referenceDate": null,
       "changed": null,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "status": "access_failed",
       "message": "HTTP 404 · 마지막 정상 문서 해시·원본 기준일 유지.",
-      "durationMs": 3964
+      "durationMs": 4386
     },
     {
       "code": "IL",
@@ -337,15 +337,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "ac292861e1d265c6689694b050e8f97dc041a3e2f08f5dd29fdd96fc52a418e3",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 510
+      "durationMs": 555
     },
     {
       "code": "IN",
@@ -361,15 +361,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "c49e5a109105a873dc1be1e0aba9eb6ddfae60f0d5850483cb87f24a90ba1977",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 366
+      "durationMs": 389
     },
     {
       "code": "IA",
@@ -385,14 +385,14 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
-      "durationMs": 662,
+      "durationMs": 4183,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "5c8fdbe41b1b40e7e536ae0a9444b54571e4fc73dcd0a18722b5773dab41d399",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "quantityStatus": "not_extracted"
     },
     {
@@ -411,16 +411,16 @@
       ],
       "automatic": true,
       "referenceDate": null,
-      "changed": true,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "changed": null,
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "1edf1756057f314427641c8a2877caccf3910f1cddb8c5862d389d036f8cf585",
       "lastSuccessAt": "2026-12-01T01:14:09.971Z",
-      "status": "success_changed",
-      "message": "등록한 문서 내용 변경 감지. Tesla 관련 의미는 원문 재검토 필요.",
+      "status": "access_failed",
+      "message": "HTTP 403 · 마지막 정상 문서 해시·원본 기준일 유지.",
       "quantityStatus": "not_extracted",
-      "durationMs": 312
+      "durationMs": 106
     },
     {
       "code": "KY",
@@ -439,15 +439,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "583d107a04b97dba41fa6143ecad6faa6cb45bf39e071a4caea8dae6364b7ef9",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 567
+      "durationMs": 710
     },
     {
       "code": "LA",
@@ -463,14 +463,14 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
-      "durationMs": 355,
+      "durationMs": 285,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "b8de27fed6178ce13ac9b59e887e186a5de8f3a79b59829fe05aca146781bc50",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "quantityStatus": "not_extracted"
     },
     {
@@ -490,15 +490,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "1dc8d255d1e04147513845ea43aaaf7cc77751e06b61b2e42cd765eada2eb4ac",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 434
+      "durationMs": 489
     },
     {
       "code": "MD",
@@ -514,14 +514,14 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
-      "durationMs": 950,
+      "durationMs": 1206,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "b37c843fc59fea4fbc6b34ea6c847a82033b1e8ae2fef3fceca5a1b570bce3ac",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "quantityStatus": "not_extracted"
     },
     {
@@ -542,15 +542,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "60138a1864cfc8aa01f6a1f5779d3b4a8d2c9417b890bef489833657067f574c",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 339
+      "durationMs": 636
     },
     {
       "code": "MI",
@@ -566,11 +566,11 @@
       "automatic": true,
       "referenceDate": null,
       "changed": null,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "status": "access_failed",
       "message": "HTTP 403 · 마지막 정상 문서 해시·원본 기준일 유지.",
-      "durationMs": 207
+      "durationMs": 123
     },
     {
       "code": "MN",
@@ -586,15 +586,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "d652a8f9b665256efc5c31b20ef9aab21e739fc87acf23700cb1c5fbab27b90d",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 634
+      "durationMs": 527
     },
     {
       "code": "MS",
@@ -610,15 +610,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "PDF 문서 해시 · 본문 의미/수치 추출 미연결",
       "contentHash": "75f7ca0f9033f49f5723268a443037c46537e3e7c39c6af3b119143da0bb2fdd",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 371
+      "durationMs": 441
     },
     {
       "code": "MO",
@@ -637,15 +637,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "6e5054d07e6d9a78f10d79d27dee7e74b25f1619fd3329d5221093ea4c50b052",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 702
+      "durationMs": 742
     },
     {
       "code": "MT",
@@ -661,14 +661,14 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
-      "durationMs": 258,
+      "durationMs": 490,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "0aae5c7bc3a2e7826df6099d4ac0888822f2b9bea2c2d7aab084ba0c8bf3ce5c",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "quantityStatus": "not_extracted"
     },
     {
@@ -685,14 +685,14 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
-      "durationMs": 182,
+      "durationMs": 326,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "5a10d8ebdfa47454292a44bf3620f2f0426edcd198d43572d14405f4d1c09aef",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "quantityStatus": "not_extracted"
     },
     {
@@ -709,15 +709,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "bdb59c825c7d9aa7df8e227bfb0ed5917e02a482cc71778eb6ea8bd829b80cbb",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 95
+      "durationMs": 175
     },
     {
       "code": "NH",
@@ -733,14 +733,14 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
-      "durationMs": 330,
+      "durationMs": 269,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "049a2fb14ee7698af15a1c3c18c0c9f8aa9ab5df12fc6dca7c1856b63b018f87",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "quantityStatus": "not_extracted"
     },
     {
@@ -760,14 +760,14 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
-      "durationMs": 343,
+      "durationMs": 580,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "9ab80da75181fbe994af390b4e8376126bfba65244078796a64c2dc68a158160",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "quantityStatus": "not_extracted"
     },
     {
@@ -784,15 +784,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "556ddf3c92843c7a50dfa7d486a5282d5cc354197859bde03bcdac2c8f9ae302",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 1472
+      "durationMs": 3490
     },
     {
       "code": "NY",
@@ -808,15 +808,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "PDF 문서 해시 · 본문 의미/수치 추출 미연결",
       "contentHash": "0e29859daf18c9014d1f0e9b475f056796037e29d665fa45f56a73419ecc5be8",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 317
+      "durationMs": 735
     },
     {
       "code": "NC",
@@ -832,14 +832,14 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
-      "durationMs": 869,
+      "durationMs": 683,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "24f71e4e52c906808e8388a4a6768150589a49477b60bfe0005bedebf8f72085",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "quantityStatus": "not_extracted"
     },
     {
@@ -856,14 +856,14 @@
       "automatic": true,
       "referenceDate": null,
       "changed": true,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "status": "success_changed",
       "message": "등록한 문서 내용 변경 감지. Tesla 관련 의미는 원문 재검토 필요.",
-      "durationMs": 295,
+      "durationMs": 410,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
-      "contentHash": "ec98fced7dbbeb57802e6c2371a3e9042f25ef057073a30d60e9bc27ac984ad5",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "contentHash": "5ba5dc098419af8a1264639b971f7881ded6353409c301be11f3dfbea4dfd31e",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "quantityStatus": "not_extracted"
     },
     {
@@ -880,11 +880,11 @@
       "automatic": true,
       "referenceDate": null,
       "changed": null,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "status": "access_failed",
       "message": "HTTP 404 · 마지막 정상 문서 해시·원본 기준일 유지.",
-      "durationMs": 37
+      "durationMs": 276
     },
     {
       "code": "OK",
@@ -900,11 +900,11 @@
       "automatic": true,
       "referenceDate": null,
       "changed": null,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "status": "extraction_failed",
       "message": "문서 용량 제한 초과 · 다운로드 생략 · 마지막 정상 문서 해시·원본 기준일 유지.",
-      "durationMs": 108
+      "durationMs": 180
     },
     {
       "code": "OR",
@@ -920,15 +920,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "8480963e8606500c6282a6e732b45b86876875d230efb8312419d2f6cb529975",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 380
+      "durationMs": 585
     },
     {
       "code": "PA",
@@ -944,15 +944,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "e6ee2654fcab8a44fb43fd82c7ee730202a4a6d8b5e2eb257c8b9afebb28dc47",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 461
+      "durationMs": 448
     },
     {
       "code": "RI",
@@ -968,15 +968,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "8dcc649aac1f1ee4878722971fa7cee0b12103ef42a3fa11d23007e7f039075f",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 338
+      "durationMs": 483
     },
     {
       "code": "SC",
@@ -995,15 +995,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "0f3136512895263e2a3fd7f6e6bd988e42cd994b54e19b0fbcd7658425c7a5c1",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 843
+      "durationMs": 806
     },
     {
       "code": "SD",
@@ -1019,7 +1019,7 @@
       "automatic": true,
       "referenceDate": null,
       "changed": null,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "75c5b56e59108750dbfdd8c0388fabceb05a38d295d2660b54c173cf57f16b68",
@@ -1027,7 +1027,7 @@
       "status": "extraction_failed",
       "message": "AV 관련 본문 추출 확인 실패 · 마지막 정상 문서 해시·원본 기준일 유지.",
       "quantityStatus": "not_extracted",
-      "durationMs": 129
+      "durationMs": 151
     },
     {
       "code": "TN",
@@ -1042,12 +1042,12 @@
       "checkedOn": "2026-10-23",
       "automatic": true,
       "referenceDate": null,
-      "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
-      "attempts": 2,
-      "status": "success_unchanged",
-      "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
-      "durationMs": 426,
+      "changed": null,
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
+      "attempts": 1,
+      "status": "access_failed",
+      "message": "HTTP 403 · 마지막 정상 문서 해시·원본 기준일 유지.",
+      "durationMs": 453,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "c3026764495ca4096a5122af043461f66cda2ca5310033d3d3b1b458d970c5e6",
       "lastSuccessAt": "2026-12-01T01:14:09.971Z",
@@ -1072,15 +1072,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "33b25d5e133559946336b6bf7be184d0b87b28ed8c12b1d41ae6a5fda8987705",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "last_good_or_unknown",
-      "durationMs": 615,
+      "durationMs": 714,
       "numericParserConnected": true,
       "numericCheckState": "failed",
       "numericLastSuccessAt": "2026-11-04T22:40:54.238Z",
@@ -1100,15 +1100,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "ff13a26cc20861f503235da4968795a176107937ad479f7bfcbedb840afa12b2",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 276
+      "durationMs": 294
     },
     {
       "code": "VT",
@@ -1124,15 +1124,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "e40c9a0a7894c3ff6901dba41f95e3eb07358a7ab5dac919d189338a18403b38",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 1141
+      "durationMs": 876
     },
     {
       "code": "VA",
@@ -1148,15 +1148,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "9b12202a4c593a1fe6c795ad0390434d5dbf94b4dc840f1b9bd22a91c8647bc4",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 328
+      "durationMs": 456
     },
     {
       "code": "WA",
@@ -1172,15 +1172,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "f180438bd05321f4bea6c973f0395ef7ebf083a51a3c456932213ae868b3d002",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 247
+      "durationMs": 173
     },
     {
       "code": "WV",
@@ -1195,15 +1195,15 @@
       "checkedOn": "2026-10-23",
       "automatic": true,
       "referenceDate": null,
-      "changed": null,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
-      "attempts": 2,
-      "status": "access_failed",
-      "message": "The operation was aborted due to timeout · 마지막 정상 문서 해시·원본 기준일 유지.",
-      "durationMs": 20000,
+      "changed": true,
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
+      "attempts": 1,
+      "status": "success_changed",
+      "message": "등록한 문서 내용 변경 감지. Tesla 관련 의미는 원문 재검토 필요.",
+      "durationMs": 617,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
-      "contentHash": "f0bbd27af6d7e819d1e445f3309d3b334f7aedf60ac32a361d9fc4f9d8768ec5",
-      "lastSuccessAt": "2026-11-20T01:15:48.499Z",
+      "contentHash": "13d009a37b5510974d2f9b689bed3683aa69a7372f1fc399600d357a5810bd9e",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "quantityStatus": "not_extracted"
     },
     {
@@ -1219,16 +1219,16 @@
       "checkedOn": "2026-10-23",
       "automatic": true,
       "referenceDate": null,
-      "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
-      "attempts": 1,
+      "changed": null,
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
+      "attempts": 2,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "0576cc1fa8c2be85d2f1dc22298a90b6d96a96c463868273ae28d5cc50e47198",
       "lastSuccessAt": "2026-12-01T01:14:09.971Z",
-      "status": "success_unchanged",
-      "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
+      "status": "access_failed",
+      "message": "The operation was aborted due to timeout · 마지막 정상 문서 해시·원본 기준일 유지.",
       "quantityStatus": "not_extracted",
-      "durationMs": 502
+      "durationMs": 20002
     },
     {
       "code": "WY",
@@ -1244,15 +1244,15 @@
       "automatic": true,
       "referenceDate": null,
       "changed": false,
-      "lastCheckedAt": "2026-12-01T01:14:09.971Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "attempts": 1,
       "contentType": "HTML 문서 변경 감지 · 차량 수 추출 미연결",
       "contentHash": "e40c0991a7a2c05769011adf0ddda77d8d4d6f021b716a4b022b26aa666ee14a",
-      "lastSuccessAt": "2026-12-01T01:14:09.971Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "status": "success_unchanged",
       "message": "등록한 문서 내용 변경 없음. 주 전체에 신규 발표가 없다는 뜻은 아님.",
       "quantityStatus": "not_extracted",
-      "durationMs": 389
+      "durationMs": 286
     }
   ],
   "international": [
@@ -1356,7 +1356,7 @@
       "asOf": "2026-11-01T22:54:31.982Z",
       "asOfMeaning": "공식 등록부 스냅샷을 확인한 시각. 모든 차량의 신규 등록일이 아님.",
       "firstCollectedAt": "2026-10-23T04:56:23.970Z",
-      "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
       "lastSuccessAt": "2026-11-04T22:40:54.238Z",
       "checkState": "failed",
       "error": "등록부 차종 분류 누락 · 미분류 차량이 있어 차종별 0대를 확인할 수 없음 · 마지막 정상값 보존",
@@ -1379,8 +1379,8 @@
       "asOf": "2026-11-26T20:05:45.000Z",
       "asOfMeaning": "민간 재집계가 공개한 마지막 동기화 시각. 신규 등록일과 별도.",
       "firstCollectedAt": "2026-10-23T05:09:46.286Z",
-      "lastCheckedAt": "2026-12-02T17:35:18.700Z",
-      "lastSuccessAt": "2026-12-02T17:35:18.700Z",
+      "lastCheckedAt": "2026-12-02T17:59:55.781Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "checkState": "ok",
       "error": null,
       "historical": {
@@ -1392,7 +1392,7 @@
         "verification": "unofficial",
         "dateBasis": "publisher_calendar",
         "timezone": null,
-        "sourceAsOf": "2026-12-02T09:35:20-08:00",
+        "sourceAsOf": "2026-12-02T10:00:27-08:00",
         "definition": "FSD Database가 TxDMV 동기화별 일일 등록 총계로 공개한 이력. 과거 차종 구분·날짜의 시간대는 미공개. 직접 수집한 KST 시각의 공식 스냅샷과 별개.",
         "points": [
           {
@@ -1401,7 +1401,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-10",
@@ -1409,7 +1409,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-11",
@@ -1417,7 +1417,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-12",
@@ -1425,7 +1425,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-13",
@@ -1433,7 +1433,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-14",
@@ -1441,7 +1441,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-15",
@@ -1449,7 +1449,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-16",
@@ -1457,7 +1457,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-17",
@@ -1465,7 +1465,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-18",
@@ -1473,7 +1473,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-19",
@@ -1481,7 +1481,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-20",
@@ -1489,7 +1489,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-21",
@@ -1497,7 +1497,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-22",
@@ -1505,7 +1505,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-23",
@@ -1513,7 +1513,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-24",
@@ -1521,7 +1521,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-25",
@@ -1529,7 +1529,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-26",
@@ -1537,7 +1537,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-27",
@@ -1545,7 +1545,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-28",
@@ -1553,7 +1553,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-29",
@@ -1561,7 +1561,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-06-30",
@@ -1569,7 +1569,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-01",
@@ -1577,7 +1577,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-02",
@@ -1585,7 +1585,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-03",
@@ -1593,7 +1593,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-04",
@@ -1601,7 +1601,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-05",
@@ -1609,7 +1609,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-06",
@@ -1617,7 +1617,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-07",
@@ -1625,7 +1625,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-08",
@@ -1633,7 +1633,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-09",
@@ -1641,7 +1641,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-10",
@@ -1649,7 +1649,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-11",
@@ -1657,7 +1657,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-12",
@@ -1665,7 +1665,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-13",
@@ -1673,7 +1673,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-14",
@@ -1681,7 +1681,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-15",
@@ -1689,7 +1689,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-16",
@@ -1697,7 +1697,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-17",
@@ -1705,7 +1705,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-18",
@@ -1713,7 +1713,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-19",
@@ -1721,7 +1721,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-20",
@@ -1729,7 +1729,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-21",
@@ -1737,7 +1737,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-22",
@@ -1745,7 +1745,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-23",
@@ -1753,7 +1753,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-24",
@@ -1761,7 +1761,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-25",
@@ -1769,7 +1769,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-26",
@@ -1777,7 +1777,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-27",
@@ -1785,7 +1785,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-28",
@@ -1793,7 +1793,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-29",
@@ -1801,7 +1801,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-07-30",
@@ -1809,7 +1809,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-10",
@@ -1817,7 +1817,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-11",
@@ -1825,7 +1825,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-12",
@@ -1833,7 +1833,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-13",
@@ -1841,7 +1841,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-14",
@@ -1849,7 +1849,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-15",
@@ -1857,7 +1857,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-16",
@@ -1865,7 +1865,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-17",
@@ -1873,7 +1873,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-18",
@@ -1881,7 +1881,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-19",
@@ -1889,7 +1889,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-20",
@@ -1897,7 +1897,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-21",
@@ -1905,7 +1905,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-22",
@@ -1913,7 +1913,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-23",
@@ -1921,7 +1921,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-24",
@@ -1929,7 +1929,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-25",
@@ -1937,7 +1937,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-26",
@@ -1945,7 +1945,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-27",
@@ -1953,7 +1953,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-28",
@@ -1961,7 +1961,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-29",
@@ -1969,7 +1969,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-30",
@@ -1977,7 +1977,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-08-31",
@@ -1985,7 +1985,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-01",
@@ -1993,7 +1993,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-02",
@@ -2001,7 +2001,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-03",
@@ -2009,7 +2009,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-04",
@@ -2017,7 +2017,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-05",
@@ -2025,7 +2025,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-06",
@@ -2033,7 +2033,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-07",
@@ -2041,7 +2041,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-08",
@@ -2049,7 +2049,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-09",
@@ -2057,7 +2057,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-10",
@@ -2065,7 +2065,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-11",
@@ -2073,7 +2073,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-12",
@@ -2081,7 +2081,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-13",
@@ -2089,7 +2089,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-14",
@@ -2097,7 +2097,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-15",
@@ -2105,7 +2105,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-16",
@@ -2113,7 +2113,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-17",
@@ -2121,7 +2121,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-18",
@@ -2129,7 +2129,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-19",
@@ -2137,7 +2137,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-20",
@@ -2145,7 +2145,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-21",
@@ -2153,7 +2153,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-22",
@@ -2161,7 +2161,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-23",
@@ -2169,7 +2169,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-24",
@@ -2177,7 +2177,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-25",
@@ -2185,7 +2185,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-26",
@@ -2193,7 +2193,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-27",
@@ -2201,7 +2201,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-28",
@@ -2209,7 +2209,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-29",
@@ -2217,7 +2217,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-09-30",
@@ -2225,7 +2225,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-01",
@@ -2233,7 +2233,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-02",
@@ -2241,7 +2241,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-03",
@@ -2249,7 +2249,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-04",
@@ -2257,7 +2257,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-05",
@@ -2265,7 +2265,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-06",
@@ -2273,7 +2273,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-07",
@@ -2281,7 +2281,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-08",
@@ -2289,7 +2289,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-09",
@@ -2297,7 +2297,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-10",
@@ -2305,7 +2305,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-11",
@@ -2313,7 +2313,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-12",
@@ -2321,7 +2321,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-13",
@@ -2329,7 +2329,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-14",
@@ -2337,7 +2337,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-15",
@@ -2345,7 +2345,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-16",
@@ -2353,7 +2353,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-17",
@@ -2361,7 +2361,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-18",
@@ -2369,7 +2369,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-19",
@@ -2377,7 +2377,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-20",
@@ -2385,7 +2385,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-21",
@@ -2393,7 +2393,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-22",
@@ -2401,7 +2401,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-23",
@@ -2409,7 +2409,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-24",
@@ -2417,7 +2417,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-25",
@@ -2425,7 +2425,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-26",
@@ -2433,7 +2433,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-27",
@@ -2441,7 +2441,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-28",
@@ -2449,7 +2449,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-28T08:03:31.055Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-29",
@@ -2457,7 +2457,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-29T09:45:36.803Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-30",
@@ -2465,7 +2465,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-30T10:12:55.549Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-10-31",
@@ -2473,7 +2473,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-10-31T08:31:56.096Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-01",
@@ -2481,7 +2481,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-01T14:20:48.733Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-02",
@@ -2489,7 +2489,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-02T11:25:45.804Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-03",
@@ -2497,7 +2497,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-03T12:02:27.072Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-04",
@@ -2505,7 +2505,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-04T16:25:03.192Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-05",
@@ -2513,7 +2513,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-05T12:31:01.417Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-06",
@@ -2521,7 +2521,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-18T01:12:53.524Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-07",
@@ -2529,7 +2529,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-18T01:12:53.524Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-08",
@@ -2537,7 +2537,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-18T01:12:53.524Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-09",
@@ -2545,7 +2545,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-18T01:12:53.524Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-10",
@@ -2553,7 +2553,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-18T01:12:53.524Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-11",
@@ -2561,7 +2561,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-18T01:12:53.524Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-12",
@@ -2569,7 +2569,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-18T01:12:53.524Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-13",
@@ -2577,7 +2577,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-18T01:12:53.524Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-14",
@@ -2585,7 +2585,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-18T01:12:53.524Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-15",
@@ -2593,7 +2593,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-18T01:12:53.524Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-16",
@@ -2601,7 +2601,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-18T01:12:53.524Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-17",
@@ -2609,7 +2609,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-18T01:12:53.524Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-18",
@@ -2617,7 +2617,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-18T14:14:36.858Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-19",
@@ -2625,7 +2625,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-19T13:28:17.280Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-20",
@@ -2633,7 +2633,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-20T13:09:34.057Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-21",
@@ -2641,7 +2641,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-21T11:23:52.613Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-22",
@@ -2649,7 +2649,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-22T08:08:21.610Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-23",
@@ -2657,7 +2657,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-23T14:54:15.460Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-24",
@@ -2665,7 +2665,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-24T12:38:54.910Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-25",
@@ -2673,7 +2673,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-25T17:24:28.698Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-26",
@@ -2681,7 +2681,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-26T11:03:23.798Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-27",
@@ -2689,7 +2689,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-27T12:44:38.424Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-28",
@@ -2697,7 +2697,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-28T13:14:08.493Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-29",
@@ -2705,7 +2705,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-29T10:38:16.212Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-11-30",
@@ -2713,7 +2713,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-11-30T11:51:34.211Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-12-01",
@@ -2721,7 +2721,7 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-12-01T21:31:29.432Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           },
           {
             "date": "2026-12-02",
@@ -2729,13 +2729,13 @@
             "cybercab": null,
             "model_y": null,
             "firstCollectedAt": "2026-12-02T17:35:18.700Z",
-            "lastCheckedAt": "2026-12-02T17:35:18.700Z"
+            "lastCheckedAt": "2026-12-02T17:59:55.781Z"
           }
         ],
         "firstCollectedAt": "2026-10-28T08:03:31.055Z",
         "updatedAt": "2026-12-02T17:35:18.700Z",
-        "lastCheckedAt": "2026-12-02T17:35:18.700Z",
-        "lastSuccessAt": "2026-12-02T17:35:18.700Z",
+        "lastCheckedAt": "2026-12-02T17:59:55.781Z",
+        "lastSuccessAt": "2026-12-02T17:59:55.781Z",
         "checkState": "ok",
         "error": null,
         "revisions": [
@@ -3014,6 +3014,356 @@
   "discovery": {
     "items": [
       {
+        "id": "685ecea20ff8c7ae45c9b4f2",
+        "title": "Tesla Files Plans for 48-Stall Private Robotaxi Charger Near Tampa - BASENOR - Tesla Accessories",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeUFINkFmR3BidGd0NEwzRWMxTVNGeUxnZVc2QldKNFNKMHA4T0lwMl95Ny1LM09sMW5wWm5jUU9ieGxON3pLX3h2MjZLNC1DV09DdnpFVEYtUUFsQ19zUXJsYUZKOVhmQ3pLQVNnQjhTa3NaOS0zbi1lZGZRYnpTRkQ5bTFOcmFBRUVEZGVtcjkyc3VFaFVHQVM2cC1BOTVnTzJz?oc=5",
+        "publisher": "BASENOR - Tesla Accessories",
+        "publishedAt": "2026-12-02T16:03:48.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "5abe029b527fbd72615b304e",
+        "title": "Motional starts fully driverless Uber robotaxi rides in Las Vegas - Drive Tesla Canada",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY1p1M1R1cENVUWRIdXBHYUQ4VWUySWg2MUlwRlVJZWI2OFBtd2g0TXlzMHRkdWYxXzFDb0VYanlVUTVOVVRaN2RKTUZHYUw5Y2dUdEE3UXhwbDU2WGt4cnRpRTQtOEVZcXNkTGt2TDV4MEd3VnFYcEZWVC1HYWlSY25CVGRwWFY0VGs4?oc=5",
+        "publisher": "Drive Tesla Canada",
+        "publishedAt": "2026-12-02T15:52:14.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "0a1df32bcbd24697896f7741",
+        "title": "Tesla Brings Cybercab to Thailand’s Motor Expo - TeslaNorth.com",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55TnBiNjVrWlUyU2dFcHV5UFdqQnNTOWpTTUhVenMyTXZyVmRVb2RQVGZwWnl2R2JJTzB2VjFGS05hODBxa0dtbXlTbWFaem1wcmpfOWlvYzBxSWVETWlNMWt5X3MyblNLbEswVW9fNFVLa0ZKQ1BwOUlaMHlYZE0?oc=5",
+        "publisher": "TeslaNorth.com",
+        "publishedAt": "2026-12-02T15:25:56.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "0db85375c97fea6100803269",
+        "title": "Tesla teases a Cybercab arrival in Miami for Dec. 10 - NeoTeo",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR0kwOGVQY1N2NDFsTERsTS0tSENwOWFKWDExY0QtbDVtdjNxTVdEems5VVUxMkMxX3NONW5BVVlBa2tCaEVtRGhZa3N5emNBWjBWaTB4TXpLUmhqTTNOUDVnVzFPTlNiSkxXc2NWcTVBLXZJWWwyOGZlWEhtNUlxRHlMWQ?oc=5",
+        "publisher": "NeoTeo",
+        "publishedAt": "2026-12-02T14:02:33.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "95b85d91049f3a6dd4b74404",
+        "title": "Tesla files plans for 48-stall Robotaxi Supercharger in Tampa - Drive Tesla Canada",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYlFDNUNtaUh0ZEVjM0plendiQVdFbU51aGdCRDZjZk9LODh1V1VqTU94Wlh3WUx3SDFWdnJHNHhTdUxEMzZTTDRaOEJzbFdJZ3hQZm1CV01oc1BJUy1lZ3gtcTBSc1RNNW9LUTB0NUNXdkhUcTYxcXJkMnA4aXJEek5ld1lyX00?oc=5",
+        "publisher": "Drive Tesla Canada",
+        "publishedAt": "2026-12-02T14:02:00.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "033aabe85120720a12c91886",
+        "title": "Tesla Cybercab Is Coming to Miami on December 10 - Drive Tesla Canada",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QYkk0QS0wMG5McFNMMEdIdkVVQlJ1ejhkNWxFY1JSYlEtZXpOc2MwMUZ6ZnUxeHpkT2t1VWxZdmhtWnY0S1U4VnczOVlKR0t1WXNENkh5WTNyNmhzbkNlREtBWGY0QlF4V0NxMVpRYVRfSjlE?oc=5",
+        "publisher": "Drive Tesla Canada",
+        "publishedAt": "2026-12-02T13:32:00.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "cc2b2a00d9d87832b77523b8",
+        "title": "Tesla To Release Cybercab In Miami; Stock Dips - Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU2hqY2RMNWw0YmNLMnV5R2NkSmhEazR6S2NaSmFoc0FFTzJDci0xZHptcmVFbWdaUzZ3Z29GUGNHWVFjbGJBb2JwT1RSLTNuWEdoUWROUEMwZ05pUU81QXh4MEFKOTY5NkF1WldvY1Q1aFM0VGtISWphWWVEVGRkZENnWGtLV0ktRlE?oc=5",
+        "publisher": "Investor's Business Daily",
+        "publishedAt": "2026-12-02T13:31:00.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "133f71b3880864b9c647f1b2",
+        "title": "My first Tesla Cybercab ride was nearly flawless — even when an accident blocked the road - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTl9Ia2V0a29FQTluY3ZPSnJ0TllLNDlwTElsMWs0RXdaUzNUcDRMekpudHJRTTNVa0NqWkh3SmJaTF9FRXdVTmFRaThXdUhZaVNJOHh2MDY2Q2R6TDNFU19sY3FhRUlveGJLNmExSzFpdEMyLUd3ekNab2hKNk5oamY4QnJQN3BHWjloMlBlbGZtaV9IeENPUVlCN1RVcm9EZm9zejROR1NSVndldTZycHVDT29sbFptcW90THlhLVladVc0SEZsQ1BNSGlmYTMwbGNTLTJKemFDbG1XcXY2SnZpeDFCTEk?oc=5",
+        "publisher": "Yahoo Finance",
+        "publishedAt": "2026-12-02T12:36:40.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "0c765b9cfa3dd25e2953f98f",
+        "title": "Tesla's $29,990 Cybercab Raises a Big Question: Who Will Own the Robotaxi Fleet? - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbng1ZURjUDYzazhKem95aExVamRZaDZMbE9RS0diYzBrZkV0MTBMY1pxeENabFRxWTNpS05xSU5LZEptdlNwS2NySkp0NkI3bTBvdWxSSkt3R3BPT25NNFB5VmNpeW81elpuT3dPekZwb3YtY3dIZ2hGejN5WVppcnRRajZLRG9QMF8tYU54ajhtU1EzYkdUT3lCdFVpNHYzdG9nOUdSQzhUUEJmY3lnZ2JBY0tBYTBXVWFsLXM2TE0?oc=5",
+        "publisher": "The Motley Fool",
+        "publishedAt": "2026-12-02T11:45:02.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "e984b39875d5f3d0e132019e",
+        "title": "Tesla's Cybercab Aims to Eliminate Hydraulic Brakes Entirely, New Patent Adopts Aviation-Grade Flight-Control Redundancy - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ubnNZV2EwNFZGX2pCSEo5VHRUTUFnbmJvQWdKRGJCVHppQjlUb0E4cW1HRkJLRVYwZVJfSW0zbzNtaF9NbHR5b2dtWXlPU2dLemF5RDdtMlpPdGVMdjR4eUxDMkl1NHc3TVJBYkhqejE0T2JpS0E?oc=5",
+        "publisher": "BigGo Finance",
+        "publishedAt": "2026-12-02T08:26:00.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "681e382b087653572daf8058",
+        "title": "Tesla Cybercab Launches in Miami Dec. 10: Ride Details - shattered.io",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRGxjcjVLdE9BOWN6RVBsMTdmNjJiekhwY0ZqQnhORFpUUDNwenprM1VGSFZzZ3E4cDRoTWUtYlJWb280alVQZ0JPYVJOTHh5bFlWclk3Z0dWRHRwTFdIRWdEVzVhZ0ZNdWJyaWtzbjYtRzk1cWFSdGF2UmV4Rkk2RDY2dVpjRFE1bnNuN1F1MmJyckJ6?oc=5",
+        "publisher": "shattered.io",
+        "publishedAt": "2026-12-02T07:45:36.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "f16485a8c21024f3e661e45d",
+        "title": "Tesla Teases December 10 for Cybercab in Miami - TeslaNorth.com",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWHZaTnpkQUNnaV9FUDdydWFuUXpqcjFQdzhTQkowUFJyZzVxMTluRXJlVkdfdUtsUnJCWHdHWjlScjZSVmw2a1RaWVJRWExSVE9QOVQ5a3FzUmlpeks1Q2l2R2JCc213bmNoLVlaalo4YW12NlRweENUakprLVhFTE1kLVowLUVZ?oc=5",
+        "publisher": "TeslaNorth.com",
+        "publishedAt": "2026-12-02T04:53:14.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "dd3d3d5e76ed7c6e9475b714",
+        "title": "Tesla's $29,990 Cybercab raises a big question: Who will own the robotaxi fleet?",
+        "url": "https://www.msn.com/en-us/technology/tech-companies/tesla-s-29-990-cybercab-raises-a-big-question-who-will-own-the-robotaxi-fleet/ar-AA2iIbxY",
+        "publisher": "www.msn.com",
+        "publishedAt": "2026-12-02T04:45:02.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "bing-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "977dabc055a983c05d183e0b",
+        "title": "Tesla Cybercab Launches in Miami on December 10 With 175–200 Vehicles - BASENOR - Tesla Accessories",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRllTbG5NVl9PZWdLc005OW9KWU8zNF9mMHFtcTktZE5fWWdxWl9Dc3JvOXVfR05GRWl6Nnl5SDctWTZWUFU4RVZ1X3F1ZVVzaU5na0I3WlZYT2pDc1ViczNsZm5ORFBlOC0zdk5Kb3FfOEVEVy05VTBscGJpNlBxcGdmMlJRNXdtTXFuYzh6ck5xTENnaEFqd05hVVdDZkZza3VZVlNnWQ?oc=5",
+        "publisher": "BASENOR - Tesla Accessories",
+        "publishedAt": "2026-12-02T03:05:18.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "f33d2081f933990cbaf6bf4b",
+        "title": "Tesla Robotaxi: Miami-Area Firefighters Train With New Vehicles - TeslaNorth.com",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSnczajBDWkRpbkQ2QmVNQnh5aFBNTTM2ZXRPY25HOTRFeGVGdzljb3V6WTI5S1VEZVJyYWdtYkZUUnB6LWhYdVlWVjlHMTVKYThTN2Q5cmVnS082VVFyaUdzbUNIZWh1Rk1KYXJCYVg1YWkzLTdEdW5GdENBaEpNV1hn?oc=5",
+        "publisher": "TeslaNorth.com",
+        "publishedAt": "2026-12-02T01:43:30.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "0ec934b0c9abe6c67f01c5db",
+        "title": "Musk Says FSD V15’s Leap Is “25 Times,” Not 25%. Tesla’s Robotaxi Rivals Should Pay Attention - TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSzhHeUNtNVdBUFdzRFFoWjJSLVFDY0pvNV91ZUtuMTFUSUpNa2RjTTJCbnZCNXY4TnFmbFBaNGthV3J0YnNkQm81d1NZVVNMbWlGZ2U0U20xUHVRRnV6a1BuWTBNenpuNnk1RUFXNjJrYWZFVkZ5Y1g2ZXdBYzRERGItQkVodkNCcEt6QlVBWjZ4czdLOVFVUHQxT3lOWGFKeU55eEt1Y1h6Z3lGMmVjTnBUSUFsQXF4STh1Z3RMU1o0Q0U?oc=5",
+        "publisher": "TIKR.com",
+        "publishedAt": "2026-12-01T23:37:30.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "2c0fc7e11e0543c25f6c3f85",
+        "title": "Tesla Opens Cybercab Sales to Select Buyers, With Strings Attached – Dashboard by NIADA - National Independent Automobile Dealers Association",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQekJhV1pwYzdtc1NMQ1ZyaWp5VFdIR283MWs0SGF1N1djd3AzeXd0clVSN3dWR25OSWFwc0RCWEFVQXRPZW8xbUJ2RmFjZlJNcHhaTkNYTVZsZjZMQUgyX3NPOWlteE5GTUlmaDY5STNFS0tjU2x1aFhEbVpKU0xzS2VQWHVrX1lOcHBVSzNHcVJMU2NsSWU2blBR?oc=5",
+        "publisher": "National Independent Automobile Dealers Association",
+        "publishedAt": "2026-12-01T19:01:43.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "15611a788d94bec947db52d0",
+        "title": "Waymo Selects AMD Embedded Processors for Its Robotaxi Compute Platform - Drive Tesla Canada",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MTk8yWlp2UEZTbEhBZE5iY2JRUHRiTmNaZlBFMGpIc0pWbDBkWm9ibURrX3h0NkhidmN4N1pzWG9RMTJLdkNWWGd4SU8yVFdxV0JGN2dvcVJpMnVoLXNqUExMWTJHa0tpbkg1bQ?oc=5",
+        "publisher": "Drive Tesla Canada",
+        "publishedAt": "2026-12-01T18:53:34.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "864be199773ef534cc718bba",
+        "title": "Tesla Patents Brake-by-Wire With No Hydraulic Backup for Cybercab - BASENOR - Tesla Accessories",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVnBUaktCVDZiWFUtOVdYVFVRbjVPV0Q1Y2Y1eERadElockJPSTQzZk1Da0I2c2tENklUUXdmd3puNkg0cWY2RjRVSG9QZFBaZjVubHZydWwxWUpkcThtdkdlaElSRlpDSDZOVTR2UFNQOWtiSHJQaWFLbWMtSHM1Mm9OZ0dXcGJoOTE0UVVrOHdFcFA4QTZubjRnNGJBSlRpR1E?oc=5",
+        "publisher": "BASENOR - Tesla Accessories",
+        "publishedAt": "2026-12-01T18:04:18.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "40f82a70e847ed2be5fdc460",
+        "title": "'Bait and switch': Cybercab issue roasted - Newcastle Herald",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSi10OHF6NHdZN0c2TVJxMHlkak5RWXJXOW1lUVVLYzU1TzlRa19Ea2NtUURPdXFWdmJlamVsNVY2a1Z3VFZVbjZmLXY3TUpnbTJ2MjZuRE5DQmNqVzZoWVhRS2Flb2dpNWNHYzlqY29NZUJXaGxXNkF4LVdrMGI2Z3ViVjhMMjdFRExoX3NfYVd0UQ?oc=5",
+        "publisher": "Newcastle Herald",
+        "publishedAt": "2026-12-01T17:10:55.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "6a9ba8533f9e621797d5a027",
+        "title": "Robotaxi race: Cybercabs push Tesla ahead of Waymo in Texas (TSLA:NASDAQ) - Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVkFjeS1OdEZZUUE1LVBCZUw1SW9TcW4xVk44R0FCZW5NdTkxZndtb3dJZkp3eXJBOWpIelJFajlWUmZibG8xSmFEUDFuVWgtU2s3WmI0eGVjUmpGZ2R6UGdJdUR6bURPd1JBREloSGxnVC1NZ0YtTmgzTm9uUXk0emp6ZUtzZWNVV0hKZmhPOU1JRE94cjg1eGt3bTA?oc=5",
+        "publisher": "Seeking Alpha",
+        "publishedAt": "2026-12-01T17:10:39.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "2df8112c67a51a3865b198ea",
+        "title": "Kimbal Musk Reveals Size of Tesla’s Austin and Dallas Robotaxi Fleets - Drive Tesla Canada",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIdHFEUHRrVFEzazg5VC12N2duMWlJLU5hUE9HSlV2aEZSWkphRDdoaGxrMFdHRTFLN1k3bklzSjl2VWdKdWpoYi1YWDlCQkdSWlhfVEhQRVlKb1laM2M1VWtvWUxkUWZ2Q3lqb0RCTm1vSzAydjZF?oc=5",
+        "publisher": "Drive Tesla Canada",
+        "publishedAt": "2026-12-01T15:25:00.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "76536de44d5a172d27ceb801",
+        "title": "Robotaxi Fleet 'Key Reason' Tesla Will Command Premium In SpaceX Merger: BofA",
+        "url": "https://www.investors.com/news/tesla-spacex-merger-robotaxi-fleet-cybercab-waymo/",
+        "publisher": "www.investors.com",
+        "publishedAt": "2026-12-01T11:05:00.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "bing-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "2c3271e7b6fcdc1d698e7cb4",
+        "title": "Robotaxi race: Cybercabs push Tesla ahead of Waymo in Texas",
+        "url": "https://seekingalpha.com/news/4678156-robotaxi-race-cybercabs-push-tesla-ahead-of-waymo-in-texas",
+        "publisher": "seekingalpha.com",
+        "publishedAt": "2026-12-01T09:10:00.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "bing-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
+        "id": "adaa29f796bca8a949d7890a",
+        "title": "Tesla's Cybercab Fleet Is Growing Fast, but Top Analyst Says More Driverless Cars Won't Guarantee More Paying Riders: ‘It’s Demand That Drives Revenues and Earnings’",
+        "url": "https://finance.yahoo.com/technology/articles/teslas-cybercab-fleet-growing-fast-143007082.html",
+        "publisher": "finance.yahoo.com",
+        "publishedAt": "2026-12-01T06:30:00.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "bing-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
         "id": "22fe2164640c8daddb78490d",
         "title": "Tesla Robotaxi Fleet: 700 in Austin, About 1,000 in Dallas - TeslaNorth.com",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU2Rza0JYNW43OE1xSmlORE1VYjItYS1MZU9EWDZ1aEJKZmJWXzNfMFoxNF94VkJlRzFoaGEzdlc0b1hnbVA3ZkFnRE9KOS04eS02aGNFOXE0YmtZQ3RlalB4MXJNNzVRZFFzdlV4YmV6LVRtY2RuWThhSXRxY204d3BTdHQtODJZ?oc=5",
@@ -3025,6 +3375,20 @@
         "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
         "scopeMatches": {
           "US": "2026-12-01T01:14:09.971Z"
+        }
+      },
+      {
+        "id": "0ca352b19e47851ab56c67bf",
+        "title": "Kimbal Musk Says Tesla Has 700 Austin Robotaxis, About 1,000 in Dallas - TeslaNorth.com",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU2Rza0JYNW43OE1xSmlORE1VYjItYS1MZU9EWDZ1aEJKZmJWXzNfMFoxNF94VkJlRzFoaGEzdlc0b1hnbVA3ZkFnRE9KOS04eS02aGNFOXE0YmtZQ3RlalB4MXJNNzVRZFFzdlV4YmV6LVRtY2RuWThhSXRxY204d3BTdHQtODJZ?oc=5",
+        "publisher": "TeslaNorth.com",
+        "publishedAt": "2026-12-01T00:55:59.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
         }
       },
       {
@@ -3112,6 +3476,20 @@
         }
       },
       {
+        "id": "9989c7132a809ddd37a8edda",
+        "title": "Tesla Robotaxi Hits San Antonio: 274 Sq Mi [2026] - shattered.io",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdmpRRE5GblA1R0VvSEQwUVVTNmsyaUVUeF9HR0hkSjFyUTRuQXRIUDZQT3BvVGVXZkRXX1RFMlRjczRLZlZQNnNrdGthcnN5QllKbHBlTE5yNVZjdXpMc1VMTHhSN09DRHU5ZW5MWXBOYmtWaVRzNGk4dHJ5NWV3czZ2cFNmd0N6QmwxVllzbmZobDd2SlZuOGctOFY?oc=5",
+        "publisher": "shattered.io",
+        "publishedAt": "2026-11-30T08:00:00.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
         "id": "37b5637817084d0553129525",
         "title": "- Musk Says Tesla Will Add Cybertruck Shift Before 2027 Cybercab Expansion - iTMunch",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqNm4xZENGR2wtZDFsbG5oMjhOQmlnOHNQRTBrLWNzdmptYWFob2hxT2tZNjV6MlpvcmRMMEJrX3Q0YnpKeEt4RGpSSUt3MHNfNGh6UVFlbzItUE5TNVo0dngwUlJMSU9xMVFyTms4NEE?oc=5",
@@ -3168,6 +3546,20 @@
         }
       },
       {
+        "id": "847dce0898b052c8793df324",
+        "title": "Tesla promised a robotaxi revolution: Here's the reality so far",
+        "url": "https://www.msn.com/en-us/news/other/tesla-promised-a-robotaxi-revolution-heres-the-reality-so-far/ar-AA2ix5Nj",
+        "publisher": "www.msn.com",
+        "publishedAt": "2026-11-29T16:00:11.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "bing-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
         "id": "213115f358fcf5d326a94da4",
         "title": "Tesla Promised A Robotaxi Revolution: Here's The Reality So Far",
         "url": "https://carbuzz.com/tesla-robo-taxi-what-is-it-and-is-it-actually-happening/",
@@ -3210,6 +3602,20 @@
         }
       },
       {
+        "id": "6879792f64abe049aaf44f5c",
+        "title": "Tesla Stock Guide: Deliveries, Margins, Robotaxi and EV Demand Explained - MEXC",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaWRuQjF2SHdzUnRWaVBuZEZhOTZSS3Q1c2NtNm1heFZUV19rV09pSXlYdHFTeXFMTGsxOTZzZFJfSWVyRHJBTm5xYlNwVDI5Mm4zdHVqVmVRa1JwZnVTNWg3bUZVb1dzQlFwTDVBdTRxLUxZR2hTYnV0R3VPZWU0c2d6ekVfdHAtd2MtX3FNSEljZ24zYjdFd2NVdE1zbW1HRUxXR1FWYTJlZw?oc=5",
+        "publisher": "MEXC",
+        "publishedAt": "2026-11-29T08:00:00.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
+        }
+      },
+      {
         "id": "c1f4e35bee7fcc91d9fe91f4",
         "title": "Tesla’s robotaxi of the future is here, and it doesn’t have pedals, a steering wheel or sensors — and authorities don’t know what to do with it",
         "url": "https://www.msn.com/en-us/autos/self-driving-cars/tesla-s-robotaxi-of-the-future-is-here-and-it-doesn-t-have-pedals-a-steering-wheel-or-sensors-and-authorities-don-t-know-what-to-do-with-it/ar-AA2itmp2",
@@ -3235,6 +3641,20 @@
         "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
         "scopeMatches": {
           "US": "2026-11-30T01:11:03.176Z"
+        }
+      },
+      {
+        "id": "4a5bcaa9b409b4105dfe8fa2",
+        "title": "Tesla Robotaxi Hand Signals: 0 Drivers in Texas Clip - shattered.io",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR2gxQ1BSRnhjMXNKaGQ3UVR6RTRrd2RHYlBMZTRVMTNrTm9NSGZfOWMxNlBGdW1lZUIxdHlYR2hlU3RnLUxLQ25qa2pSZTVIbGpJeDl2c3ZlaUhTbVc0ZFlpbVg2dG8ydW41bVVxUEZlTUI4cTZWdnF2eW1Ub2U2UHpuclFGeDhDY3FBNTNMNA?oc=5",
+        "publisher": "shattered.io",
+        "publishedAt": "2026-11-29T05:33:40.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
         }
       },
       {
@@ -3445,6 +3865,20 @@
         "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
         "scopeMatches": {
           "US": "2026-11-28T03:59:06.830Z"
+        }
+      },
+      {
+        "id": "754f0de7a4b3cd24f9f58bce",
+        "title": "Tesla’s Robotaxi Promises “More Cars, Less $” as Its Dallas Zone Grows 83.5% - TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSjNNd0p0b2wxLUVzc29wZktJdTlwbnVXeG1HX1gxZElHdjR2UUtrYWVpR2tQQ3ZQRG03OEh3aVMwUlBuR0c3U19PMG9XSENtWnItUnNjQlkyV3B5TlJ0Q0pBbWMzOFBGeXFNY1l3S1AwN1NheHhFT2pmVmN6c2VpRUtEbm54aFluUk9kdThtcTI2WXRKMllpUXgzVQ?oc=5",
+        "publisher": "TIKR.com",
+        "publishedAt": "2026-11-27T11:29:44.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "google-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
         }
       },
       {
@@ -4551,6 +4985,20 @@
         "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
         "scopeMatches": {
           "US": "2026-11-23T01:10:54.790Z"
+        }
+      },
+      {
+        "id": "544ff8511a3fc8698a1ca3d5",
+        "title": "Tesla Robotaxi Rules: Age, Weight, Pets And Banned Items (2027)",
+        "url": "https://thedroidguy.com/tesla-robotaxi-rider-rules-1295292",
+        "publisher": "thedroidguy.com",
+        "publishedAt": "2026-11-22T12:16:00.000Z",
+        "firstCollectedAt": "2026-12-02T17:59:55.781Z",
+        "feedId": "bing-us",
+        "verification": "discovery_only",
+        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
+        "scopeMatches": {
+          "US": "2026-12-02T17:59:55.781Z"
         }
       },
       {
@@ -6764,454 +7212,6 @@
         "scopeMatches": {
           "US": "2026-11-17T01:15:54.982Z"
         }
-      },
-      {
-        "id": "0b942cc7f321b19537e474b8",
-        "title": "You'll Have to Pay Twice for Tesla's Personal Cybercab - ExtremeTech",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbTVpWHpkYXRURVQ2dXFCYmlhOFk0bEpyVzlyLTlEQ3pVV0hlMjRidjZ0OXZodzFLLWVwWG1rd25EZTVXOVVBWTdYNmY0UTBsZVhneG9LZllNMHlEcVlJWV8wb2l0Q0ZTc0MxMzh3dGFJUmNzWXdKblhZbzc3YVJSUzhnandUNkIyYW9EYnJ3?oc=5",
-        "publisher": "ExtremeTech",
-        "publishedAt": "2026-11-16T16:15:39.000Z",
-        "firstCollectedAt": "2026-11-18T01:12:53.524Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-18T01:12:53.524Z"
-        }
-      },
-      {
-        "id": "3bb38b8e0be405e4f4426ff6",
-        "title": "You'll Have to Pay Twice for Tesla's Personal Cybercab - Yahoo Autos",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2pBZ1Nteng3aHZxMjR3RFYzaEZrMjRMRkw0MnRIRG9TY0FHX0ExWk40Mmh1YlFvRjY3ZE8zNkdHV3UtN1hLdUs3b2p6NUlZVkVESnpGQlRjN0IzOVRzSDRBdzM4VFVJenFMYVg4ZmsxbFJXNVJLYmR3Tkl1YUh4QW5pS2ZWaTBWMW11dkFKTDZtTGxMUHBMUU53OTZ1UWM?oc=5",
-        "publisher": "Yahoo Autos",
-        "publishedAt": "2026-11-16T16:15:39.000Z",
-        "firstCollectedAt": "2026-11-20T01:15:48.499Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-20T01:15:48.499Z"
-        }
-      },
-      {
-        "id": "5858778d44722a25635aeef2",
-        "title": "Tesla plans to manufacture the Cybercab in Germany: it will invest 3 billion euros - LIGA.net",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb3VTelVPZzhGUjNXNmJ2N21PMGxwblgwdkdkSUJDWnJlcFBzQTlhYkFKdEx5NWVTb3ZLT1N6RGsxX2VXOUU3TG5QUUJDN0hSd1VHRDVRUG15aVo1TEdPMzdtbTlyaV93aklzb3ZvMWFDejc1ZTJiQUZ5clJNNGVzLThkMnBTSmFBYV9WZFRHZ2p1RjUzSnQ0akJCamlOdV9GVjFxM3ZoVF8tMS00a29KclRtbjZyVWVWcWIwcdIBwgFBVV95cUxQbVZJZFh3alJNbW9fV1MxVnlTaDRCczVkTmxVbHQtSmt4dmMzMXJaSjRGU0tGZXJUUmI0OTVBSU4yWjZKbmNGYktIYkxtUmJPOExnZl9IaGNqRjJYdW5XaWkxOGhZcmtDbWRhZ1NGNzFRWmZhTGE3UkVsdWZJLXlzREUyRF9Zam5XRzlNQ3ZSYWZsV2FVSmpwYjVhZjZ3Z3RRbGx1a0N0dXFYTGNLbWo2eFp5VGxTcHE5ZlRTdW5xa0RoUQ?oc=5",
-        "publisher": "LIGA.net",
-        "publishedAt": "2026-11-16T16:12:09.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "f7e64329bcc0ee19865ad070",
-        "title": "Tesla Robotaxi Coverage, City by City: 8 Numbers That Matter - BASENOR - Tesla Accessories",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa2FtckY4ZkNWc0V3YXZYYlFOYUROaU5GT1R5OXBxWFJ1TW53M0ZnRXNGUGpxck5lRG9IQ0wwRDdnNy1LeVZ2cERtd3NXd25hQUM3dlRIdWZ0Snl6N2FBVFY1TDA5RXB6SWNHZHJ1U1ktd2tLN3g0Y3VHZE9aNVBwa2NXVVc3eWxVeXJ3aHJWOC1vTGZDTTRkSQ?oc=5",
-        "publisher": "BASENOR - Tesla Accessories",
-        "publishedAt": "2026-11-16T16:08:30.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "d7182c65f77152d0363ea6ab",
-        "title": "Tesla plans a €3 billion expansion of its Berlin plant, starting with a hall that could build up to 1 million Cybercabs - MLQ.ai",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTGN4T20yRmF4N055Vy14M0h3RV9TM3B6aFJ4cXJjVHRlNXNLVGp2VTc5QzRSUy1vcUVoMzkzckhvQUo0Q2ZBWGl1S3RnYXRrd0l2UGxfai1JRmJZemtsQ2VwNVBIblNRWGxGeXNMVTBiSHZXX2ptNUtiRUItUlVwdF9fWjdMZEFIbTZvVG1BX2tUUXczRUFmT3JydTloSVhKa2gwZTlxdHpFQndyZ2oyV3RGV0FDdlV4SGhUcGJzVENWT1Q0MWtsVW9BZFFGbFhmTmVVRA?oc=5",
-        "publisher": "MLQ.ai",
-        "publishedAt": "2026-11-16T16:06:59.000Z",
-        "firstCollectedAt": "2026-11-18T01:12:53.524Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-18T01:12:53.524Z"
-        }
-      },
-      {
-        "id": "793a7c029ae1c88000d817d8",
-        "title": "Tesla Cybercab retails at US$30k, still no NHTSA approval - Automotive World",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdDhKUkhaMHRaS1BZLXFYa0YyQWd2QWd2VV9hWEQybFVMVzl6US0zeWpCWDRZUFQzWVNjb2xNaHIxdTFlUjR2cFFUMmpzYVJVV1pYWUxac0V0VWs0bjlGaU4xNFQ3ckg0X1B3bXVnVi14cVgxd0FhdFZQdUZWbmtzeThPU0pBQWJ6Z2djTlJ4RGNtWTlpcWxPeg?oc=5",
-        "publisher": "Automotive World",
-        "publishedAt": "2026-11-16T15:45:34.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "941adc41a0c8d26abda0482b",
-        "title": "Tesla announces €3 billion Giga Berlin expansion to build Cybercab - Drive Tesla Canada",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pbXRsMzJ3c0hWOE0tODhDQjVyUm9La0YwUmZvU2lhaE9SOWF4SnpZYkFnNUhadFZRQlZBbDBYenJnMWstMEZYbEVtd0ZSZDRlNGRDbU5EbW45WkQ2ZklLYktwZXU0ZUtWcmVUQg?oc=5",
-        "publisher": "Drive Tesla Canada",
-        "publishedAt": "2026-11-16T15:28:55.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "37a79e34b262fd5003b87fdd",
-        "title": "Tesla to Invest €3 Billion in German Factory to Produce One Million Cybercabs Annually - BGNES",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYWd6bmpiX25Qa0FOZjY1NXB6WE9JYWJMTW02eHNkaHREMXJscXJsZ2RMSEpmZzY4UEw5WG1IUHlPZ1hkRHFXYk9Wakp3ZFVYcmlSRDY2ZEo3c2x0ZkF2Q0QzanoxLTEwbERfUVlzMG0xRXhKLWhjcEtDZDJOaTQzTHZYOVVyaXM3eDVHUWpENVViODlrSmpzMUpZaVVlcm56N3RfX0pYck1FNTN5SzdTcXBiN00?oc=5",
-        "publisher": "BGNES",
-        "publishedAt": "2026-11-16T15:25:18.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "fbeabb4aec36afe337851a3d",
-        "title": "Tesla to build Cybercab robotaxi at Giga Berlin – €3 billion expansion, production planned from 2029 - Paul Tan's Automotive News",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ScFBsZTRUNnFWNHA3MC1ON2xzUDNVOHBodTcyQnpyZ3pkek8zTHNoSkZBM2hXRHAwUFFzQVBYV1NtXzNTTzhEUGVEeDdfQTVsdERGcnEtYzVibmE4Y2lXSXN6VEg3OHRtczVsTEgzVmdXMlZyZWRQTHZIS3VLVTQ?oc=5",
-        "publisher": "Paul Tan's Automotive News",
-        "publishedAt": "2026-11-16T15:18:14.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "eb1abaf5f907a1054171697f",
-        "title": "Tesla Cybercab Now Open To Select Customers For $29,990 - Artvoice",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTXJNQkttUnVnODZFWVRMelBBWXZXazMtMWhUSUp4UEhlWm5WMTRmeEo3Nmg5UkNFUUxkdENBMHAzUVNCY1J6dUJkdHhFanh2YmhiYzdSdnFFOGhJZkFKeEhSTW1taTBzUmFVd0ZJeGRtZ29uVzJtbV9ZbGY5NGlCcw?oc=5",
-        "publisher": "Artvoice",
-        "publishedAt": "2026-11-16T15:15:46.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "0c7546450c6a89b7b8bd15b9",
-        "title": "Tesla Cybercab Sales Open to Select Customers at $29,990 Plus $299 a Month - Technology Org",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPczZzeWsxMS1OUXp5OFlnLWNyYTY3dGNhOWVnUW1mUHdMLWJBMGV2SWhXYkFBMVNwV2VyZW1TTDhVUXVUcGdRNXUzbXltXzBzaTNydXJyaUhqUG9mS0RaOVgtV29yNlZ4azZYTVZCdjhHSFc0ekQ5MmtSdlRZc3gtc1M1b1ZGS0FNZGI3XzdxeElkdU9TZGoySmxtZzVtdmxDU3pMenlR?oc=5",
-        "publisher": "Technology Org",
-        "publishedAt": "2026-11-16T14:51:00.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "c9a92702a87a21bf45544e1a",
-        "title": "Tesla Nearly Doubles Its Miami Robotaxi Service Area - TeslaNorth.com",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYkxRT21Lc0EzbnFwMzFKeWZuYmh5NlFCdGtfbDNSMHJYY2M4M2pCdTVJdXlXZVlBN2tfTFlmTWR1OVBST04tTXFTcWJCLW54MFVjVE5qX1d4TlBLcmtfVW04Qi1qN3h0UThhUTF5YmJuRkRIYlVjUEY0MVlSdnJySDVNV3llRncwUV9F?oc=5",
-        "publisher": "TeslaNorth.com",
-        "publishedAt": "2026-11-16T14:27:24.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "05e4006cc13f8f096aa292df",
-        "title": "Tesla to Invest $3.3 Billion in Berlin Hall That Could Build Cybercabs - Electric Vehicles",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVHZCM08tdTktTGJuU3diWXZka0hZTXNvOE1fZ055SVpvUmZndEVmOTRVcG1PUG9TUzA1WGRmaGFBbnRmRlRGZ3FFbGo4NF9iQ0FTaVhUcnpJbVh0aWQ0QnlxTVNqZDh6N1ZwODhLRS15X2Y2N3dyY0QxSVdNVFFlLXpZRTUzVk1WbGkyWlVSNkJkQlNyMzNEMFF1ZDFzUEVWbldCUTNyZEc?oc=5",
-        "publisher": "Electric Vehicles",
-        "publishedAt": "2026-11-16T14:24:00.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "e5935c1bb519d47ef96ebe68",
-        "title": "Tesla opens driverless Cybercab to select private buyers - https://www.indiagazette.com/",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2hEV2N0SU1wTl9iMHdEc2FFdGo0Vi1jWjJaTHBINjR4VjJWVFlES1VCX211U2IyVFhhcmNOaG1UdUVnRWxQQVlORWpPcHBUbzNlc1B1MlFJS2I4TFN4UjNGcWZBUURYMWlKQ1dsNmZ6Rkx3WTlRdkxZaXlKZnJFZlB3TmxmdzVGcHowRmRJNGg0UXVzUGdQaWcwWVRETkswMHc?oc=5",
-        "publisher": "https://www.indiagazette.com/",
-        "publishedAt": "2026-11-16T14:21:00.000Z",
-        "firstCollectedAt": "2026-11-18T01:12:53.524Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-18T01:12:53.524Z"
-        }
-      },
-      {
-        "id": "9d8c62565e96c6107bd2dde1",
-        "title": "Tesla begins selling fully autonomous Cybercab to private customers - Latest news from Azerbaijan",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1F3V3VMMlY3RXloN0pBQmVCenVRNkphSFB6MDVSN3ZxT2p3TV8yT0Q0R0FMbnFrYTh1YTlkbWFVSFFlS3NBOTVtcERvUTl0ODBieXF2S29oS2xlRUJtMng4alpyODMySVc4Y2JLUWFBN1pQRWlxaFk4UnV6c09IYTRUbTdXdWxFNy0xdlFNYnhvQQ?oc=5",
-        "publisher": "Latest news from Azerbaijan",
-        "publishedAt": "2026-11-16T13:00:11.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "cd82a3c9fab7c18de3c3ca42",
-        "title": "Jeremy Clarkson tries out the Tesla Cybercab in Texas and reveals why the ride gave him ten minutes of serious anxiety - Supercar Blondie",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT0JJaFVKSF9ibHdLZlJmdldkejBhNlNNWTBDN0RUMzBlWnhDeFk4UWhPczFkOElSRGJnSjNOdndQLTJBb2Z6aTVlOUpESkNsUVpfVEVoZ1NLbGlYQTFOQXBOVmI4c2dxTDBKOWJ2UXltdUI1V3hhZFA4TWR0cnlPWldDTjgtQ2NaZy1uMUpB?oc=5",
-        "publisher": "Supercar Blondie",
-        "publishedAt": "2026-11-16T12:41:00.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "47d8a0137388f45c2e09a08b",
-        "title": "Tesla takes an early step for bringing the Cybercab to the masses (TSLA:NASDAQ) - Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdTdDSXVfZVV3a190dkluanQ1SHBZald4UTJZamRaclBWMXhXMUcxc2dHNFMzdXYteUgtZ0xNSWdyVmR3V1hncWROREZpTjc0N2FNTnVhYU1YVnRJM0lFVDNiWFVXMEM0bDlaSVE2Q3lGcnNYb2tpelhScVFCUEVlLTlYTTFYejV5S1RZTjBkYVVnTVNTWUNNOUNtQ2J5bzdlRDlwWDhB?oc=5",
-        "publisher": "Seeking Alpha",
-        "publishedAt": "2026-11-16T12:26:52.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "ded750f4914249bbb63a3923",
-        "title": "Tesla Robotaxi Could Match Waymo’s U.S. Miles in 2027, JPMorgan Says - Electric Vehicles",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUzRqdEQ4MUF3bnVneDExYjJybzBZLTZqZk15d3RJYWRMRTB5OEgwQ1JndnBxeHJFMlpyZl9YemQ4ZDZVRUYzYWt4Y1NJU3FtMzQxWE1nS2QyQWk2Z2ZUc2M2a2FLckx6WlNaX2t3a1VhQjhIYjBsaHl1VmRBMGp6ZXptNGxNT1U2eEsyVUY3NmhKLWpNR3FIRk83MW9Zdm02NlJN?oc=5",
-        "publisher": "Electric Vehicles",
-        "publishedAt": "2026-11-16T12:15:00.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "6fb646ec1cbc57583529357a",
-        "title": "'Bait and switch': Cybercab issue roasted - Inner East Review",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQW9Yd3pvalppX2h1MG5CVERhOEtCS2FWOUpaYko3MDBZczZaYWZrMmxycGNjcFdnU25SdjI4OHNUcFNQN0xzVXBlUmt4Y0dRUXJEZ190dk9zaXBub1NzMWh0OXFpdTZIblhqdUdzeExodG9hc2FUQUU1Ymlha3JNVGNEdUZZRENEcDZQWmhoUzhSUQ?oc=5",
-        "publisher": "Inner East Review",
-        "publishedAt": "2026-11-16T11:21:27.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "d03ce5f8964ef27feb1e37f7",
-        "title": "Tesla's Cybercab sales to the public are early validation of robotaxi push, JPMorgan says",
-        "url": "https://www.msn.com/en-us/technology/tech-companies/tesla-s-cybercab-sales-to-the-public-are-early-validation-of-robotaxi-push-jpmorgan-says/ar-AA2hySw2",
-        "publisher": "www.msn.com",
-        "publishedAt": "2026-11-16T11:21:02.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "bing-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "dd5931698cb613670d5e5b19",
-        "title": "Tesla's Cybercab sales to the public are 'early validation' of robotaxi push, JPMorgan says",
-        "url": "https://finance.yahoo.com/markets/stocks/article/teslas-cybercab-sales-to-the-public-are-early-validation-of-robotaxi-push-jpmorgan-says-192145629.html",
-        "publisher": "finance.yahoo.com",
-        "publishedAt": "2026-11-16T11:21:00.000Z",
-        "firstCollectedAt": "2026-11-23T01:10:54.790Z",
-        "feedId": "bing-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-23T01:10:54.790Z"
-        }
-      },
-      {
-        "id": "82c081907df171c8afa47eaa",
-        "title": "You Can Now Buy A Tesla Cybercab — But It'll Probably Cost More Than You Think",
-        "url": "https://autos.yahoo.com/ev-and-future-tech/articles/now-buy-tesla-cybercab-itll-191700634.html",
-        "publisher": "autos.yahoo.com",
-        "publishedAt": "2026-11-16T11:16:00.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "bing-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "76294967957b6e0b7c1f5160",
-        "title": "Tesla Cybercab for private sale comes without steering wheel but with restrictions - electrive.com",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHlmVXRJMkt1V3FVZHZnT2x3b0NpVUNnMDF0NlhoTjNBRGRrSkFjRTVkVmNpa2ZscUNJMkZLRG5KME9WMzYxMHRjWEM5T2pyTnJtUzl0ckI4Q0xQclIxMlZYc1NZa0lZNEo4UWNRVGNyUXZwVTVFQlhuMmR4VkxERnpjWEJYc2piRFE2QmZWdnlJcGZPOWFfOHBqeGIwZXYzYmNBeWZTMVpqNHJWR0UwMnAwZ2NRUjlOY3ZWMg?oc=5",
-        "publisher": "electrive.com",
-        "publishedAt": "2026-11-16T11:00:00.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "84b61bf98b2fc6961ec7f5b8",
-        "title": "Marques Brownlee calls Elon Musk's bluff and pays $30K to order a Tesla Cybercab only to find some stunning details - Supercar Blondie",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbTJqUUZhTlQ4aDhRUkFlSGlvQW16V2lqU2RrRVFYd1FjX1ZoT05nSnAtcmd1Ui1GT0kya196dmtQdVA4MDNtb1pPVzcwLUNjbG1qeEwwR0sybDFvbWZQYVhIN1NjbnJBSnFjV1NVSk9FclpRSldOemtfNGh3dUx0eHhrQThISk1KZXhsRFln?oc=5",
-        "publisher": "Supercar Blondie",
-        "publishedAt": "2026-11-16T09:47:00.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "d8674422a5c445390fa3fb9e",
-        "title": "Tesla Opens Cybercab Sales At $29,990 With A Required $299 Monthly Fee",
-        "url": "https://www.forbes.com/sites/jonmarkman/2026/11/16/tesla-opens-cybercab-sales-at-29990-with-a-required-299-monthly-fee/",
-        "publisher": "www.forbes.com",
-        "publishedAt": "2026-11-16T08:26:00.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "bing-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "5e73416df3cc4bfed6a48bd6",
-        "title": "Tesla invites customers to buy a Cybercab for $29,990 - Team-BHP",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1SQmc3djJpWWU1SWNuNXFZRWswa1JSSmFvcHAyckxocE1GVE5hS2I0UGpQWVpaNnQyQXdTcFBfcXlOMEZZWHNNRHFPU0JGUGJ0bTFxX3MyYkRpdkYxbzNCX2RPWmRSMS1hNFpWbVlOWG9KdkZVY0pHeHZpenHSAYIBQVVfeXFMTjRNWnRSQ2EtakdNN0Y0YWNlRXRVXzNWR0ItUTJENU9wMmJKTlVPdThhTXNRWHQwMDhZdm5ZVDRsNS1pa1pfOWJFMVQ1bVJ2eHlQM2VfOVJFWnVXRzRBckJObzZmZ0RlaXhBNWJmYnl1ZFYwRmVfX01uelE5M2RUOEZnUQ?oc=5",
-        "publisher": "Team-BHP",
-        "publishedAt": "2026-11-16T08:17:11.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "88ed3aed9dd3404150badd74",
-        "title": "Tesla may test customer-owned Robotaxis as early as next month, Musk says",
-        "url": "https://www.teslarati.com/tesla-may-test-customer-owned-robotaxis-early-next-month-musk-says/",
-        "publisher": "www.teslarati.com",
-        "publishedAt": "2026-11-16T08:04:00.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "bing-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "f53e68e80abb9adeaabdaa80",
-        "title": "Tesla's Cybercab can now be yours, sort of - The Rundown AI",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MYlJIMFFSZkZ4TGhEdU1LU2RfQ1A5X19iLWYzR3lKODBLUDZNUTN6MGJqNUJqbmtjaVQwM2dfaXp6MG9ncElmMVZ4M0M4eWZTR0h2Z1VRTTdjSElFNDNMNHJDN1BTbXk2TXYySUZDcTc4UFNvVVlHR3YxRUxRcG8?oc=5",
-        "publisher": "The Rundown AI",
-        "publishedAt": "2026-11-16T08:00:00.000Z",
-        "firstCollectedAt": "2026-11-23T01:10:54.790Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-23T01:10:54.790Z"
-        }
-      },
-      {
-        "id": "02634a5d80f4a0b73469f1f5",
-        "title": "'Bait and switch': 2026 Tesla Cybercab self-driverless car goes on sale but there's some major technicalities - CarsGuide",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZTdkY19RVkE4SGotX1FKNkdxclhVXzhMZFdaVXJDZjhJZHFkSU16eDg4QnRPMGl4dFFUWktpMHpkS3RTWVhNRzRkVmZIX2d2YnhqYmpuMFpISG9acWMxRUlLSjNicDZKWGlCWEZyeVBjT3ozN2g3RE9VeWtILXBZN2czZTJKam9iREtsTGpFWjdDeGZkU3hJWmdEeG5Cc1VUMmZKb29wTFoyMmRQZnlhdGVDVDNaRERMQlpBMHNxeXBWRVcxX0hZ?oc=5",
-        "publisher": "CarsGuide",
-        "publishedAt": "2026-11-16T05:11:47.000Z",
-        "firstCollectedAt": "2026-11-18T01:12:53.524Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-18T01:12:53.524Z"
-        }
-      },
-      {
-        "id": "114fc756abdb8608e69ab563",
-        "title": "Tesla's Cybercab goes up for personal sale, but owners must pay $299 monthly - Firstpost",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX3dDbjJ5b1d5UDJablhNYUMxT3pDUDlfaExhRVdjV2JaTDNsRXdKRTU3SHJ0VS1sblhwU2pnOGlLNWxXaUpsczBZZTBhLThzRzJMalRhaVVXVG1CbHRoN2cwYlhkbnFsME51dzcteDJBbFRQbnJvNHRKa3ZvN0Nfa0pHdUk5bFlpZy1hdG5Ed2U1TUFOQ0s2SVlVSEtBcERTZWl2X3Vnc1hFeDdBdWRmOWdXTDdxcmY0Y3fSAb8BQVVfeXFMUHdkcXVRTjY2NEpCZnZkTUF1bVk1N3dmQUdySGM1dFQ2TnVkRXhtSjB5ZGFaSUIzV080NklDcDBxWEgwVzJpWEVsMDZGWmotYXVQcndneHMwVlF2UXpUNVlwWmNxaGk5WTNHRENPNl9jUERRTHBzQjBuVlQzOVMzdmlEQlYxSTFjV0g5eXpacU5zaEFDNy1ZRVlsMFlXZW5iMXRaWWFXNDdUcUo2WFZfNG01SXUtMFpZS1g3ellJRHM?oc=5",
-        "publisher": "Firstpost",
-        "publishedAt": "2026-11-16T02:37:29.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
-      },
-      {
-        "id": "17b98d2f8b339db1b690d090",
-        "title": "Why did Tesla step forward to sell ‘the $30,000 Cybercab’… is the answer ‘subscriptions’? - 경향신문",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGdGdrM1kzZHg4N0M5YXcweEpiMG5EaGk5NTZndVdUZU5KLWNTa2pyMlpoQVlHal9oSHJzaUVoaHNJTFVTMV9EaHlTdnhCeGdJMXBrUWhRaF8xVTlheHc?oc=5",
-        "publisher": "경향신문",
-        "publishedAt": "2026-11-15T22:17:00.000Z",
-        "firstCollectedAt": "2026-11-16T01:13:56.339Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-16T01:13:56.339Z"
-        }
-      },
-      {
-        "id": "fa4aecedca2b30e828e4399e",
-        "title": "Tesla Sells Autonomous Cybercab as Personal Vehicle in U.S. - 조선일보",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSWZjMUpfR01XQmpvOVhWVzM3SzctY1ZSRkVCWF81V3Z3WVBxbmRrY2ZZWkt1MHdEUnBVeFJ3RjdsTDRWMkNQTzZFem5ocnd3UHI4Z2ZzNF8xdHAxQVQ4ak55S2gxdUEwLUV1MG9VZll4WW9lU3JBTEpWS2VadVVlWEwtcDdUaVRG?oc=5",
-        "publisher": "조선일보",
-        "publishedAt": "2026-11-15T20:44:20.000Z",
-        "firstCollectedAt": "2026-11-17T01:15:54.982Z",
-        "feedId": "google-us",
-        "verification": "discovery_only",
-        "note": "검색 피드에서 발견한 원문 검토 후보. 기사 제목만으로 차량 수·허가·상업운행을 확정하지 않음.",
-        "scopeMatches": {
-          "US": "2026-11-17T01:15:54.982Z"
-        }
       }
     ],
     "runs": [],
@@ -7220,28 +7220,28 @@
         "id": "google-us",
         "name": "Google News · 미국 Tesla Robotaxi 검색 RSS",
         "url": "https://news.google.com/rss/search?q=Tesla%20(robotaxi%20OR%20Cybercab)%20(USA%20OR%20%22United%20States%22%20OR%20%22U.S.%22)%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-        "checkedAt": "2026-12-01T01:14:09.971Z",
+        "checkedAt": "2026-12-02T17:59:55.781Z",
         "state": "ok",
-        "lastSuccessAt": "2026-12-01T01:14:09.971Z",
-        "found": 52,
+        "lastSuccessAt": "2026-12-02T17:59:55.781Z",
+        "found": 45,
         "message": "검색 RSS 조회 성공. 원문 검토 후보이며 신규 진출 확인과 구분."
       },
       {
         "id": "bing-us",
         "name": "Bing News · 미국 Tesla Robotaxi 검색 RSS",
         "url": "https://www.bing.com/news/search?q=Tesla+robotaxi+(USA+OR+%22United+States%22)&format=rss",
-        "checkedAt": "2026-12-01T01:14:09.971Z",
+        "checkedAt": "2026-12-02T17:59:55.781Z",
         "state": "ok",
-        "lastSuccessAt": "2026-12-01T01:14:09.971Z",
-        "found": 12,
+        "lastSuccessAt": "2026-12-02T17:59:55.781Z",
+        "found": 11,
         "message": "검색 RSS 조회 성공. 원문 검토 후보이며 신규 진출 확인과 구분."
       }
     ],
     "lastRun": {
-      "checkedAt": "2026-12-01T01:14:09.971Z",
+      "checkedAt": "2026-12-02T17:59:55.781Z",
       "successfulFeeds": 2,
       "totalFeeds": 2,
-      "newCandidates": 19,
+      "newCandidates": 33,
       "state": "completed_with_review_candidates",
       "scope": "US",
       "note": "미국 관련 검색 후보이며 원문 검토 전입니다. 모든 미국 지역의 모든 소식을 포괄하지 않습니다."
@@ -10533,8 +10533,8 @@
   "summary": {
     "jurisdictions": 51,
     "checkedToday": 51,
-    "success": 43,
-    "accessFailed": 6,
+    "success": 41,
+    "accessFailed": 8,
     "extractionFailed": 2,
     "unconnected": 0,
     "unresearched": 0,
@@ -11487,9 +11487,34 @@
         "scope": "US",
         "note": "미국 관련 검색 후보이며 원문 검토 전입니다. 모든 미국 지역의 모든 소식을 포괄하지 않습니다."
       }
+    },
+    {
+      "id": "monitor-2026-12-03",
+      "startedAt": "2026-12-02T17:59:55.781Z",
+      "completedAt": "2026-12-02T18:00:28.853Z",
+      "summary": {
+        "jurisdictions": 51,
+        "checkedToday": 51,
+        "success": 41,
+        "accessFailed": 8,
+        "extractionFailed": 2,
+        "unconnected": 0,
+        "unresearched": 0,
+        "countNotPublic": 0,
+        "numericParsers": 1
+      },
+      "discovery": {
+        "checkedAt": "2026-12-02T17:59:55.781Z",
+        "successfulFeeds": 2,
+        "totalFeeds": 2,
+        "newCandidates": 33,
+        "state": "completed_with_review_candidates",
+        "scope": "US",
+        "note": "미국 관련 검색 후보이며 원문 검토 전입니다. 모든 미국 지역의 모든 소식을 포괄하지 않습니다."
+      }
     }
   ],
-  "registrationLastAttemptAt": "2026-12-02T17:35:18.700Z",
+  "registrationLastAttemptAt": "2026-12-02T17:59:55.781Z",
   "modelHistory": [
     {
       "sourceId": "tslafg",
@@ -11512,7 +11537,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11525,7 +11550,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11538,7 +11563,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11551,7 +11576,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11564,7 +11589,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11577,7 +11602,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11590,7 +11615,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11603,7 +11628,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11616,7 +11641,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11629,7 +11654,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11642,7 +11667,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11655,7 +11680,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11668,7 +11693,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11681,7 +11706,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11694,7 +11719,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11707,7 +11732,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11720,7 +11745,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11733,7 +11758,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11746,7 +11771,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11759,7 +11784,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11772,7 +11797,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11785,7 +11810,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11798,7 +11823,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11811,7 +11836,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11824,7 +11849,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T19:00:07.411Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11837,7 +11862,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-30T16:43:48.816Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11850,7 +11875,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-10-31T20:04:27.750Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11863,7 +11888,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-11-01T14:20:48.733Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11876,7 +11901,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-11-18T14:14:36.858Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11889,7 +11914,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-11-18T14:14:36.858Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11902,7 +11927,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-11-18T14:14:36.858Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11915,7 +11940,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-11-18T14:14:36.858Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11928,7 +11953,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-11-18T14:14:36.858Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11941,7 +11966,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-11-19T13:28:17.280Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11954,7 +11979,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-11-20T13:09:34.057Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11967,7 +11992,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-11-21T19:27:34.923Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -11993,7 +12018,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-11-23T14:54:15.460Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -12006,7 +12031,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-11-24T23:05:19.485Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -12019,7 +12044,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-11-25T17:24:28.698Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -12032,7 +12057,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-11-26T20:15:31.968Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -12045,7 +12070,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-11-27T22:05:45.966Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -12058,7 +12083,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-11-28T13:14:08.493Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -12071,7 +12096,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-11-29T19:24:25.343Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -12084,7 +12109,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-12-01T01:14:09.971Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -12097,7 +12122,7 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-12-02T17:35:18.700Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         },
         {
@@ -12110,12 +12135,12 @@
           "observedAt": null,
           "publishedAt": null,
           "firstCollectedAt": "2026-12-02T17:35:18.700Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "출처의 일자만 공개됨(시간대·관측 시각 미공개). 모델별 등록 이력이며 실제 운행 대수가 아님."
         }
       ],
-      "lastAttemptAt": "2026-12-02T17:35:18.700Z",
-      "lastSuccessAt": "2026-12-02T17:35:18.700Z",
+      "lastAttemptAt": "2026-12-02T17:59:55.781Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "checkState": "ok",
       "error": null,
       "revisions": [
@@ -12187,7 +12212,7 @@
           "observedAt": "2026-06-09T16:01:27.815Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "b9ef85222c36b6614223d0bdfc5986a7f733a21e6a6a56e4ee2d5daf61370a55",
           "snapshotMembershipHash": "a5cd70ff0f93f27039640fcb77e7c5e400a494f1cb68e65f1d690a504f3f0210"
@@ -12202,7 +12227,7 @@
           "observedAt": "2026-06-11T00:54:11.592Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "962ea468d4f669f17f57d818e5118b02d94b05e50b8754cc9bd1d98279622f2b",
           "snapshotMembershipHash": "3bf2a2a37bd5ffddb8b0dc1188567087347fee4d117f27e49aae830c575812f4"
@@ -12217,7 +12242,7 @@
           "observedAt": "2026-06-28T00:16:21.136Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "3c5a0f84be253099484571b909ebdd9ea504836a87a36ee810612b0e26324639",
           "snapshotMembershipHash": "4caecfcfe87c34d86290a6180905a60db832a8df910efe1d2f529d046254b4a6"
@@ -12232,7 +12257,7 @@
           "observedAt": "2026-07-02T13:50:21.156Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "a3ac799394e663fe8563525aaf7136b8c47ae2385fbd959e76c17e74a3d629c1",
           "snapshotMembershipHash": "77629e706acf33b1ac52e59427bc9f0df1c2a5be6e31f729ce1bcd8c24ed8279"
@@ -12247,7 +12272,7 @@
           "observedAt": "2026-07-14T22:27:10.894Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "e59422d1a2028b673d6a1290430dd1aafddef6f6dae6eb2a2e41a365c8ef0b70",
           "snapshotMembershipHash": "f0aad18a620c303857fd996cdb782c8516bb78da3124ae46207eea82bd07a04e"
@@ -12262,7 +12287,7 @@
           "observedAt": "2026-07-15T20:42:31.732Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료. 보관 명부의 누락 모델 1건은 당시 전체명부가 단일차종이라는 명시 보도와 완전 명부의 폐쇄집합 대조로 보완. 공식 모델 이력 아님. 근거: https://eletric-vehicles.com/tesla/tesla-expands-model-y-robotaxi-fleet-in-texas-by-50-in-a-single-day/",
           "snapshotHash": "86805df2a65c5925f1acc458a556b8832a0c91d789404b92e6f86b669509b1d0",
           "snapshotMembershipHash": "7c879783b8f81b0a200a7e18fe63e340fb8f5f4f1f1e558cdbdf04ec50489e4c",
@@ -12291,7 +12316,7 @@
           "observedAt": "2026-07-30T02:26:59.847Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료. 보관 명부의 누락 모델 1건은 당시 전체명부가 단일차종이라는 명시 보도와 완전 명부의 폐쇄집합 대조로 보완. 공식 모델 이력 아님. 근거: https://eletric-vehicles.com/tesla/tesla-expands-model-y-robotaxi-fleet-in-texas-by-50-in-a-single-day/",
           "snapshotHash": "7f849a4a6868751576c14b973ffb7f222b3a576da7d377ffccb8d6d8cfcdeeea",
           "snapshotMembershipHash": "2048465c419c73101e0a4adae5196e955f6fb4541d031f2c5876bd929a8117a9",
@@ -12320,7 +12345,7 @@
           "observedAt": "2026-08-11T18:14:04.261Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료. 보관 명부의 누락 모델 1건은 당시 전체명부가 단일차종이라는 명시 보도와 완전 명부의 폐쇄집합 대조로 보완. 공식 모델 이력 아님. 근거: https://eletric-vehicles.com/tesla/tesla-expands-model-y-robotaxi-fleet-in-texas-by-50-in-a-single-day/ 출처 공백 후 최초 관측 5건: 실제 등록일 미상. 이 날짜는 차량 명부 스냅샷 관측일.",
           "snapshotHash": "dd5f6fa14ae1f38f4d37e99ecc6bbe21c78b09615269322ebe4353312b4b34e2",
           "snapshotMembershipHash": "22acd510ee8dc51fbacd8978296a3a25083da4e5f5fa30212b53ed111664477b",
@@ -12349,7 +12374,7 @@
           "observedAt": "2026-08-23T02:55:32.333Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료. 보관 명부의 누락 모델 1건은 당시 전체명부가 단일차종이라는 명시 보도와 완전 명부의 폐쇄집합 대조로 보완. 공식 모델 이력 아님. 근거: https://eletric-vehicles.com/tesla/tesla-expands-model-y-robotaxi-fleet-in-texas-by-50-in-a-single-day/",
           "snapshotHash": "e97eeb76ad4597ea6994b490403c78449505726b0cff380bbb7400557e6cccea",
           "snapshotMembershipHash": "e59eaf1026d67f2546d56531a3c70f639a9e0a41dbf3cf6e92f3166c34d84247",
@@ -12378,7 +12403,7 @@
           "observedAt": "2026-08-27T15:21:49.803Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료. 보관 명부의 누락 모델 1건은 당시 전체명부가 단일차종이라는 명시 보도와 완전 명부의 폐쇄집합 대조로 보완. 공식 모델 이력 아님. 근거: https://eletric-vehicles.com/tesla/tesla-expands-model-y-robotaxi-fleet-in-texas-by-50-in-a-single-day/",
           "snapshotHash": "1d5a75789bc2865c16e957f85ceef68dbbf5bfc7b5bf488aa8c8cb0e12a246f9",
           "snapshotMembershipHash": "e1abf830973fb161e86cf0f0b5350e32d3cf4490548214098408d6248ba1e12d",
@@ -12407,7 +12432,7 @@
           "observedAt": "2026-08-28T16:36:49.827Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "615ed4236dba6128cbd0e8e0afd8acc06a6922e72b0778128e554d59e5cd1d73",
           "snapshotMembershipHash": "0f31bde5a82722962570d9b1f69c1d54ff9c4abf648c8c955fb11cb5c857eea2"
@@ -12422,7 +12447,7 @@
           "observedAt": "2026-08-31T18:44:27.825Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "79eaebce6c1f015e99fcc8774fc2a87b10fbd59be101926ca87893148d470e14",
           "snapshotMembershipHash": "5491cc7818a270db57b015deec9bf90d2ca382c9e3ad4b39cbb4ba2744e88e2e"
@@ -12437,7 +12462,7 @@
           "observedAt": "2026-09-02T22:01:48.901Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "60f208cab2797aab1fe008363cc5afe8f15226309d4fa8313c9af19799949431",
           "snapshotMembershipHash": "2b58ae85d4652cfeca053c892b3e8935decd187decdc139a4dbcbc5fc35e6554"
@@ -12452,7 +12477,7 @@
           "observedAt": "2026-09-03T14:34:48.987Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "7ac15cf859c7328ff7b42205bb48727053dcf8a418893233d5fa0d9b2bee1772",
           "snapshotMembershipHash": "2b58ae85d4652cfeca053c892b3e8935decd187decdc139a4dbcbc5fc35e6554"
@@ -12467,7 +12492,7 @@
           "observedAt": "2026-09-04T23:23:44.086Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "4c30f66627973fbd7890ae7cb48b9e0dcb4cb9276b4f341c4e8b37789a278b26",
           "snapshotMembershipHash": "7adb3983e43aee0ec803d7d59b602d1dd07245417546ce3314c4627e684975a7"
@@ -12482,7 +12507,7 @@
           "observedAt": "2026-09-09T03:37:34.543Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "f5247e82af6243e5bde7f45de4befdb4b2a73cc260dba0621aef4e16ba0338f2",
           "snapshotMembershipHash": "67f15b85dfd78a1322141266e331d4fb7a96d9d58898b0c54b762b5e57cf2f81"
@@ -12497,7 +12522,7 @@
           "observedAt": "2026-09-11T01:55:43.850Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "a7bdb667ea6ccd60a0b2c3b58bac6b94658b5c0aedae6d3c1600a85079da31cd",
           "snapshotMembershipHash": "88a616da2eb3cf9865460bb0c8b6c6b23252bd4a089030090fa68a78aa28b188"
@@ -12512,7 +12537,7 @@
           "observedAt": "2026-09-19T00:04:04.573Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "9c98562d9d977a3385ebc2c69b2b0d98672920008d72b411f5bc0b1fdd167780",
           "snapshotMembershipHash": "ce9728420442c57c8a5f36a3f0816b119b9e62580c8232ae364b94d8571548c6"
@@ -12527,7 +12552,7 @@
           "observedAt": "2026-09-22T20:48:59.829Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "7bff9616efdbaf825864db62a075cfdc2d45980afc33280afe03d4996c68d59b",
           "snapshotMembershipHash": "2a36323177841ae67bb49ca555d619af8bb454dfb3d9822b225ba64761180403"
@@ -12542,7 +12567,7 @@
           "observedAt": "2026-09-24T03:53:01.223Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "575bbf30c61247f01e3c7860d9d912f90912274ea98d1e3530378421eff52ff5",
           "snapshotMembershipHash": "042fb066385f7477212d7c498d7c5abecd946869bb5300861f6a87455179721b"
@@ -12557,7 +12582,7 @@
           "observedAt": "2026-09-25T20:46:55.959Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "36d8053ea87b0ea64d5aeea5a0a5b3c539fee1318d2ca761e929b56ad68f2d22",
           "snapshotMembershipHash": "cc342d4ffc2d3cdcd07d08fbd2c191fa4a5cfa9816ac1cad502afe82703c4f12"
@@ -12572,7 +12597,7 @@
           "observedAt": "2026-10-02T18:32:59.487Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "29880b9728ee8455c2badc11977204ea3c55257e9f033748135f6a8c062e4a84",
           "snapshotMembershipHash": "93064820a479d45780b2db6d4f2fc69c375592d635a43c81d0933f4aa0d0169f"
@@ -12587,7 +12612,7 @@
           "observedAt": "2026-10-09T00:41:39.396Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료. 출처 공백 후 최초 관측 150건: 실제 등록일 미상. 이 날짜는 차량 명부 스냅샷 관측일.",
           "snapshotHash": "e5139413acfe84a2dfd6d982479827173c99188f74ec7d5b045cae6029797a55",
           "snapshotMembershipHash": "3c2e18a148eb253a47e4c3fcc633d03ddf96719ce6df30805476e87cbf21c611"
@@ -12602,7 +12627,7 @@
           "observedAt": "2026-10-15T02:32:25.105Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "12ede0d4f10164afbc1b11b4b14facd44a072508915d6abeb81eec467974f6d8",
           "snapshotMembershipHash": "620380e6f4d30b456fb192217a2d564e288f6a591f05954dd4364d7484a38e82"
@@ -12617,7 +12642,7 @@
           "observedAt": "2026-10-17T03:39:42.743Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "d19fb007c6c93276f0b671fca4c89ce84bd2d3e73f1e6a9f56644b7a599eeccc",
           "snapshotMembershipHash": "4046ef1a10a2cdfc7a4c3996623174f684867d0efa50934e5b517434e1ad7c5d"
@@ -12632,7 +12657,7 @@
           "observedAt": "2026-10-22T03:53:40.017Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "089391c6014a87755b5c923148a32aa36b1acccf43a58788c2bcf9d1ada96de6",
           "snapshotMembershipHash": "918299127af436e3ff81a74981454848713453490252eda37b49a2b2b6c81c0c"
@@ -12647,7 +12672,7 @@
           "observedAt": "2026-10-23T20:47:52.990Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "b7307be504f986ee6884ee7fcbca484f9f7cb29edbe3188e8a890308d963497f",
           "snapshotMembershipHash": "59c39f3c8636d7e01546b802949ece00d51e88ae8d70b3b8aa77ad6ee0f3bdbf"
@@ -12662,7 +12687,7 @@
           "observedAt": "2026-10-25T04:51:53.032Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료. 출처 공백 후 최초 관측 32건: 실제 등록일 미상. 이 날짜는 차량 명부 스냅샷 관측일.",
           "snapshotHash": "243a87c1d40bb30c6b66bb7cc6fd33d4bd16a8743f97c72a4685e84dd6bfcd82",
           "snapshotMembershipHash": "d6cc2ef2661c44f7daafdfcaed3573ccff580dce062c46e892ee91e2ab1a389c"
@@ -12677,7 +12702,7 @@
           "observedAt": "2026-10-28T02:30:22.319Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-29T04:15:32.378Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료. 출처 공백 후 최초 관측 98건: 실제 등록일 미상. 이 날짜는 차량 명부 스냅샷 관측일.",
           "snapshotHash": "10c3165fd9dc81545c0f6e7edbd4f221be7d665343401e55e424e6aa5f4bc125",
           "snapshotMembershipHash": "58dbf623409134e9a8ae7726c4113c1d7abf7e54cd56b22489c18775f400890d"
@@ -12692,7 +12717,7 @@
           "observedAt": "2026-10-31T03:13:42.985Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-10-31T08:31:56.096Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "5f6f507935b964d2a771891e5d57f8219add4cbf06b92096d7b7a6a5bedb672c",
           "snapshotMembershipHash": "e736cbd9394d1dcbadc6a588591c0dd0328af1ce69f4d8cb2263accaab357194"
@@ -12707,7 +12732,7 @@
           "observedAt": "2026-11-01T21:34:42.818Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-11-01T22:54:31.982Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료. 출처 공백 후 최초 관측 40건: 실제 등록일 미상. 이 날짜는 차량 명부 스냅샷 관측일.",
           "snapshotHash": "b6ff5047cee3206aec7f5c316d1a49042b582b1372af73658d13e622b6ccbcfe",
           "snapshotMembershipHash": "e90d1102d20ffafdb2ecc75025d3b2c2ceb0abf41dd52830c89cd5af81d219be"
@@ -12722,7 +12747,7 @@
           "observedAt": "2026-11-09T01:18:42.631Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-11-09T06:50:25.343Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "9bebc145e63e67dd57863231eeb480599afaa666c33a934f3d0fb070501d36fa",
           "snapshotMembershipHash": "e210461df93fb21cc0cbc9177be44adad78d41a5da36308872010b81bec22f78"
@@ -12737,7 +12762,7 @@
           "observedAt": "2026-11-10T23:15:42.403Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-11-10T23:30:34.500Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "8159c38ccca92373ccd421728d2b41cbe714c7b8d18dadafe749a31f50a70a30",
           "snapshotMembershipHash": "e63ab7553f3db3e284051ca6e997a1010e70e6739a33174686a498d2b4f85402"
@@ -12752,7 +12777,7 @@
           "observedAt": "2026-11-12T00:15:42.632Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-11-12T01:12:48.574Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "424cfd1975149742e5ec92dd811deec91ceb1453ce5df01a889effd7bb2b767e",
           "snapshotMembershipHash": "b4b300efa1450d0cda5d007cc6ce2e4a56248607dbd49d017329888ec19b5f9e"
@@ -12767,7 +12792,7 @@
           "observedAt": "2026-11-14T21:41:43.210Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-11-14T23:04:09.247Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료.",
           "snapshotHash": "b96c564333cf9b73851fb81c6358f8caba88a23be7c901342c0075400e2feea9",
           "snapshotMembershipHash": "3ecfbd927f9f15a655d1bb9483a3364ef548cbfa04637ce5bb7dac1c637e2e1e"
@@ -12782,7 +12807,7 @@
           "observedAt": "2026-11-17T21:41:43.038Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-11-17T22:58:40.855Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료. 출처 공백 후 최초 관측 201건: 실제 등록일 미상. 이 날짜는 차량 명부 스냅샷 관측일.",
           "snapshotHash": "22bafbb988d6cce015bacd208365d89e0b6395a687ae02ee17e38b7808874dbd",
           "snapshotMembershipHash": "72540569e1a8036d9393ed596091839ba368e55a077d235ea63481c062608c5a"
@@ -12797,7 +12822,7 @@
           "observedAt": "2026-11-25T03:43:43.063Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-11-25T05:29:02.986Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료. 출처 공백 후 최초 관측 49건: 실제 등록일 미상. 이 날짜는 차량 명부 스냅샷 관측일.",
           "snapshotHash": "14da76322a3052365d67ae700b63c7a82422dcfa90964d48d93cb655ea76fa77",
           "snapshotMembershipHash": "7c28ad51fd0092d2c01c6942f1d67fd902b45191e6e278b79c313d3ae96d0a40"
@@ -12812,7 +12837,7 @@
           "observedAt": "2026-11-26T19:34:42.767Z",
           "publishedAt": null,
           "firstCollectedAt": "2026-11-26T20:15:31.968Z",
-          "lastCheckedAt": "2026-12-02T17:35:18.700Z",
+          "lastCheckedAt": "2026-12-02T17:59:55.781Z",
           "note": "비공식 과거 등록 스냅샷의 파생 차종 집계. 당시 명부와 현재 명시적 모델명을 대조; 실제 영업 대수·등록 발생일 아님. 스냅샷 전체 모델 대조 완료. 출처 공백 후 최초 관측 285건: 실제 등록일 미상. 이 날짜는 차량 명부 스냅샷 관측일.",
           "snapshotHash": "a636fde4e21a599519dac390696249091c25b98e72b62d33f8fafc99fabca279",
           "snapshotMembershipHash": "086af394f82fcbc966a9689107081721732e6e64524f376345f5735e73fce63a"
@@ -13020,8 +13045,8 @@
           }
         }
       ],
-      "lastAttemptAt": "2026-12-02T17:35:18.700Z",
-      "lastSuccessAt": "2026-12-02T17:35:18.700Z",
+      "lastAttemptAt": "2026-12-02T17:59:55.781Z",
+      "lastSuccessAt": "2026-12-02T17:59:55.781Z",
       "checkState": "ok",
       "error": null,
       "modelEvidenceState": "available"
