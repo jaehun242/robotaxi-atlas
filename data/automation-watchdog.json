@@ -440,6 +440,13 @@
       "completedAt": "2026-12-14T01:13:26.269Z",
       "collectionState": "partial",
       "dataLastAttemptAt": "2026-12-14T01:13:02.367Z"
+    },
+    {
+      "id": "49435901023:1",
+      "day": "2026-12-15",
+      "startedAt": "2026-12-15T01:11:07.846Z",
+      "kind": "hourly_daily_recovery",
+      "state": "started"
     }
   ]
 }
