@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "runAt": "2026-12-15T16:49:40.284Z",
+  "runAt": "2026-12-16T01:11:00.354Z",
   "activeScope": "US",
   "summaries": {
     "allocated": {
@@ -32,11 +32,11 @@
       "asOf": null
     },
     "observed": {
-      "total": 1705,
-      "cybercab": 938,
-      "model_y": 767,
+      "total": 1711,
+      "cybercab": 942,
+      "model_y": 769,
       "coverage": 14,
-      "asOf": "2026-12-15T16:07:09.057Z"
+      "asOf": "2026-12-16T01:07:04.421Z"
     }
   },
   "observations": [
@@ -3582,8 +3582,8 @@
       "city": "miami",
       "model": "model_y",
       "basis": "observed",
-      "count": 28,
-      "asOf": "2026-12-15T16:07:09.057Z",
+      "count": 31,
+      "asOf": "2026-12-16T01:07:04.421Z",
       "collectedAt": "2026-12-15T16:24:08.761Z",
       "sourceId": "pioneer-tracker",
       "sourceUrl": "https://pioneerlands.org/cybercabtracker",
@@ -3594,6 +3594,42 @@
       "verification": "unofficial",
       "discoveryThrough": "2026-12-15T02:38:06+00:00",
       "note": "원자료 Robotaxi Tracker / Ethan McKanna (https://robotaxitracker.com/)를 Pioneerlands가 집계한 공개 미러 명부. 원본 in service 화면과 필터·시각이 다를 수 있음. 최근 신규 발견 2026-12-15T02:38:06+00:00. 0은 명부 기록 0건이며 실제 차량 0대가 아님. Model Y는 같은 명부의 전체−Cybercab. 배치·영업 대수로 해석하지 않음."
+    },
+    {
+      "id": "pioneer-dallas-cybercab-2026-12-16",
+      "city": "dallas",
+      "model": "cybercab",
+      "basis": "observed",
+      "count": 109,
+      "asOf": "2026-12-16T01:07:04.421Z",
+      "collectedAt": "2026-12-16T01:11:00.354Z",
+      "sourceId": "pioneer-tracker",
+      "sourceUrl": "https://pioneerlands.org/cybercabtracker",
+      "scope": "Robotaxi Tracker 지역명 Dallas의 커뮤니티 명부 (행정경계·당일 가동 미검증)",
+      "scopeId": "tracker:area:dallas",
+      "vehicleDefinition": "community_registry",
+      "coverageComplete": false,
+      "verification": "unofficial",
+      "discoveryThrough": "2026-12-15T17:21:22+00:00",
+      "note": "원자료 Robotaxi Tracker / Ethan McKanna (https://robotaxitracker.com/)를 Pioneerlands가 집계한 공개 미러 명부. 원본 in service 화면과 필터·시각이 다를 수 있음. 최근 신규 발견 2026-12-15T17:21:22+00:00. 0은 명부 기록 0건이며 실제 차량 0대가 아님. Model Y는 같은 명부의 전체−Cybercab. 배치·영업 대수로 해석하지 않음."
+    },
+    {
+      "id": "pioneer-orlando-model_y-2026-12-16",
+      "city": "orlando",
+      "model": "model_y",
+      "basis": "observed",
+      "count": 13,
+      "asOf": "2026-12-16T01:07:04.421Z",
+      "collectedAt": "2026-12-16T01:11:00.354Z",
+      "sourceId": "pioneer-tracker",
+      "sourceUrl": "https://pioneerlands.org/cybercabtracker",
+      "scope": "Robotaxi Tracker 지역명 Orlando의 커뮤니티 명부 (행정경계·당일 가동 미검증)",
+      "scopeId": "tracker:area:orlando",
+      "vehicleDefinition": "community_registry",
+      "coverageComplete": false,
+      "verification": "unofficial",
+      "discoveryThrough": "2026-12-08T01:03:59+00:00",
+      "note": "원자료 Robotaxi Tracker / Ethan McKanna (https://robotaxitracker.com/)를 Pioneerlands가 집계한 공개 미러 명부. 원본 in service 화면과 필터·시각이 다를 수 있음. 최근 신규 발견 2026-12-08T01:03:59+00:00. 0은 명부 기록 0건이며 실제 차량 0대가 아님. Model Y는 같은 명부의 전체−Cybercab. 배치·영업 대수로 해석하지 않음."
     }
   ],
   "services": [
@@ -3826,29 +3862,29 @@
     {
       "sourceId": "tesla-support",
       "state": "failed",
-      "checkedAt": "2026-12-15T16:49:40.284Z",
+      "checkedAt": "2026-12-16T01:11:00.354Z",
       "lastSuccessAt": null,
       "message": "HTTP 403"
     },
     {
       "sourceId": "tesla-cybercab",
       "state": "failed",
-      "checkedAt": "2026-12-15T16:49:40.284Z",
+      "checkedAt": "2026-12-16T01:11:00.354Z",
       "lastSuccessAt": null,
       "message": "HTTP 403"
     },
     {
       "sourceId": "tesla-ir-q3",
       "state": "failed",
-      "checkedAt": "2026-12-15T16:49:40.284Z",
+      "checkedAt": "2026-12-16T01:11:00.354Z",
       "lastSuccessAt": null,
       "message": "HTTP 403"
     },
     {
       "sourceId": "ca-dmv",
       "state": "ok",
-      "checkedAt": "2026-12-15T16:49:40.284Z",
-      "lastSuccessAt": "2026-12-15T16:49:40.284Z",
+      "checkedAt": "2026-12-16T01:11:00.354Z",
+      "lastSuccessAt": "2026-12-16T01:11:00.354Z",
       "message": "허가 명단 접근 성공. 도시별 대수·서비스로 변환하지 않음.",
       "contentHash": "fe3f5d851bd8c0cedf76e2f82d6c6e5f0978f463b78733f720d15ad611193b33"
     },
@@ -3876,30 +3912,30 @@
     {
       "sourceId": "tx-dmv",
       "state": "failed",
-      "checkedAt": "2026-12-15T16:24:10.519Z",
+      "checkedAt": "2026-12-15T16:49:42.072Z",
       "lastSuccessAt": "2026-11-04T22:40:54.238Z",
       "message": "등록부 차종 분류 누락 · 미분류 차량이 있어 차종별 0대를 확인할 수 없음 · 마지막 정상값 보존"
     },
     {
       "sourceId": "tesla-safety",
       "state": "failed",
-      "checkedAt": "2026-12-15T16:49:40.284Z",
+      "checkedAt": "2026-12-16T01:11:00.354Z",
       "lastSuccessAt": "2026-10-23T04:55:09.000Z",
       "message": "HTTP 403 · 기존 계획·지도·최초 확인일 보존"
     },
     {
       "sourceId": "pioneer-tracker",
       "state": "ok",
-      "checkedAt": "2026-12-15T16:49:40.284Z",
-      "lastSuccessAt": "2026-12-15T16:49:40.284Z",
-      "message": "Robotaxi Tracker 공개 미러 집계 성공 · 0개 수치 신규/변경. 원자료 미러 시각 2026-12-15T16:07:09.057Z. 배치·영업 대수 아님.",
-      "sourceSnapshotAt": "2026-12-15T16:07:09.057Z"
+      "checkedAt": "2026-12-16T01:11:00.354Z",
+      "lastSuccessAt": "2026-12-16T01:11:00.354Z",
+      "message": "Robotaxi Tracker 공개 미러 집계 성공 · 3개 수치 신규/변경. 원자료 미러 시각 2026-12-16T01:07:04.421Z. 배치·영업 대수 아님.",
+      "sourceSnapshotAt": "2026-12-16T01:07:04.421Z"
     },
     {
       "sourceId": "mycybercab-austin",
       "state": "ok",
-      "checkedAt": "2026-12-15T16:49:40.284Z",
-      "lastSuccessAt": "2026-12-15T16:49:40.284Z",
+      "checkedAt": "2026-12-16T01:11:00.354Z",
+      "lastSuccessAt": "2026-12-16T01:11:00.354Z",
       "message": "Austin fleet claim 1,561+ · 원문 2026-11-17 · 주 등록 총계·Model Y와 별도."
     }
   ]
