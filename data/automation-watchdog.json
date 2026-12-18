@@ -476,7 +476,10 @@
       "day": "2026-12-18",
       "startedAt": "2026-12-18T00:47:49.175Z",
       "kind": "hourly_daily_recovery",
-      "state": "started"
+      "state": "collected",
+      "completedAt": "2026-12-18T00:48:04.880Z",
+      "collectionState": "partial",
+      "dataLastAttemptAt": "2026-12-18T00:47:50.917Z"
     }
   ]
 }
