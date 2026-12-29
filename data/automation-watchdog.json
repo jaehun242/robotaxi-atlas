@@ -566,7 +566,10 @@
       "day": "2026-12-29",
       "startedAt": "2026-12-29T01:15:23.424Z",
       "kind": "hourly_daily_recovery",
-      "state": "started"
+      "state": "collected",
+      "completedAt": "2026-12-29T01:16:03.319Z",
+      "collectionState": "partial",
+      "dataLastAttemptAt": "2026-12-29T01:15:25.136Z"
     }
   ]
 }
