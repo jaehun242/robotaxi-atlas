@@ -590,6 +590,13 @@
       "completedAt": "2026-12-30T23:46:16.026Z",
       "collectionState": "partial",
       "dataLastAttemptAt": "2026-12-30T23:45:57.658Z"
+    },
+    {
+      "id": "53078428587:1",
+      "day": "2027-01-01",
+      "startedAt": "2027-01-01T02:51:50.762Z",
+      "kind": "hourly_daily_recovery",
+      "state": "started"
     }
   ]
 }
