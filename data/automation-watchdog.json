@@ -600,6 +600,13 @@
       "completedAt": "2027-01-01T02:52:06.317Z",
       "collectionState": "partial",
       "dataLastAttemptAt": "2027-01-01T02:51:52.965Z"
+    },
+    {
+      "id": "53228398062:1",
+      "day": "2027-01-02",
+      "startedAt": "2027-01-02T01:17:48.699Z",
+      "kind": "hourly_daily_recovery",
+      "state": "started"
     }
   ]
 }
